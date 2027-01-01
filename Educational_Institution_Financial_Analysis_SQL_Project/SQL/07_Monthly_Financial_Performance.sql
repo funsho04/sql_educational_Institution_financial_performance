@@ -1,5 +1,5 @@
 /*
-PROJECT: Educational Institution Financial Performance Analysis – FY 2025
+PROJECT: Ambike International School Financial Performance Analysis – FY 2025
 SCRIPT: 07 - Monthly Financial Performance
 PLATFORM: Microsoft SQL Server (SSMS 22)
 
@@ -68,7 +68,19 @@ SELECT
         100.0 * F.fees_collected
         / NULLIF(F.fees_invoiced, 0),
         2
-    ) AS collection_rate_percentage
+    ) AS collection_rate_percentage,
+
+    SUM(A.total_revenue - A.total_expenses) OVER (
+        ORDER BY A.financial_month
+    ) AS cumulative_operating_surplus,
+
+    A.total_revenue - LAG(A.total_revenue) OVER (
+        ORDER BY A.financial_month
+    ) AS revenue_change_vs_prior_month,
+
+    A.total_expenses - LAG(A.total_expenses) OVER (
+        ORDER BY A.financial_month
+    ) AS expense_change_vs_prior_month
 
 FROM Monthly_Actual AS A
 LEFT JOIN Monthly_Budget AS B

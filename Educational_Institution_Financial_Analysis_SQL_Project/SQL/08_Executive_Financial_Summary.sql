@@ -1,5 +1,5 @@
 /*
-PROJECT: Educational Institution Financial Performance Analysis – FY 2025
+PROJECT: Ambike International School Financial Performance Analysis – FY 2025
 SCRIPT: 08 - Executive Financial Summary
 PLATFORM: Microsoft SQL Server (SSMS 22)
 
@@ -25,9 +25,11 @@ WITH Financial_Summary AS (
 ),
 Budget_Summary AS (
     SELECT
-        SUM(budget_amount_ngn) AS expense_budget
+        SUM(CASE WHEN transaction_type = 'Expense'
+                 THEN budget_amount_ngn ELSE 0 END) AS expense_budget,
+        SUM(CASE WHEN transaction_type = 'Revenue'
+                 THEN budget_amount_ngn ELSE 0 END) AS revenue_budget
     FROM dbo.budget_clean
-    WHERE transaction_type = 'Expense'
 ),
 Fee_Summary AS (
     SELECT
@@ -47,6 +49,14 @@ SELECT
         / NULLIF(F.total_revenue, 0),
         2
     ) AS surplus_margin_percentage,
+
+    B.revenue_budget,
+
+    ROUND(
+        100.0 * F.total_revenue
+        / NULLIF(B.revenue_budget, 0),
+        2
+    ) AS revenue_budget_attainment_percentage,
 
     B.expense_budget,
 

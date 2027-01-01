@@ -1,5 +1,5 @@
 /*
-PROJECT: Educational Institution Financial Performance Analysis – FY 2025
+PROJECT: Ambike International School Financial Performance Analysis – FY 2025
 SCRIPT: 01 - Data Overview and Validation
 PLATFORM: Microsoft SQL Server (SSMS 22)
 
@@ -84,3 +84,49 @@ SELECT
 FROM dbo.transactions_clean
 GROUP BY transaction_type
 ORDER BY transaction_type;
+
+
+-- 6. Check for NULL or blank values in key columns.
+-- Expected: 0 in every column.
+SELECT
+    SUM(CASE WHEN transaction_id IS NULL OR transaction_id = '' THEN 1 ELSE 0 END) AS missing_transaction_id,
+    SUM(CASE WHEN department IS NULL OR department = '' THEN 1 ELSE 0 END) AS missing_department,
+    SUM(CASE WHEN account_category IS NULL OR account_category = '' THEN 1 ELSE 0 END) AS missing_account_category,
+    SUM(CASE WHEN amount_ngn IS NULL THEN 1 ELSE 0 END) AS missing_amount
+FROM dbo.transactions_clean;
+
+
+-- 7. Check for negative or zero amounts.
+-- Expected: no rows.
+SELECT transaction_id, transaction_type, amount_ngn
+FROM dbo.transactions_clean
+WHERE amount_ngn <= 0;
+
+
+-- 8. Check transaction dates agree with the financial month.
+-- Expected: 0.
+SELECT COUNT(*) AS date_month_mismatches
+FROM dbo.transactions_clean
+WHERE FORMAT(transaction_date, 'yyyy-MM') <> financial_month;
+
+
+-- 9. Row-level fee reconciliation (totals alone can hide offsetting errors).
+-- Expected: no rows.
+SELECT financial_month, department,
+       fees_invoiced_ngn - fees_collected_ngn - outstanding_fees_ngn AS row_difference
+FROM dbo.fee_collection_clean
+WHERE fees_invoiced_ngn - fees_collected_ngn - outstanding_fees_ngn <> 0;
+
+
+-- 10. Check the grain of the budget and fee tables for duplicates.
+-- Expected: no rows from either query.
+SELECT financial_month, department, transaction_type, account_category,
+       COUNT(*) AS duplicate_count
+FROM dbo.budget_clean
+GROUP BY financial_month, department, transaction_type, account_category
+HAVING COUNT(*) > 1;
+
+SELECT financial_month, department, COUNT(*) AS duplicate_count
+FROM dbo.fee_collection_clean
+GROUP BY financial_month, department
+HAVING COUNT(*) > 1;

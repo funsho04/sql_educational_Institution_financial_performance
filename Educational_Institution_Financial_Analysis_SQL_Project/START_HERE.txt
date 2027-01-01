@@ -1,10 +1,16 @@
-SQL PROJECT – QUICK START
+AMBIKE INTERNATIONAL SCHOOL – SQL PROJECT QUICK START
 
-1. Open SSMS 22 and connect to the SQL Server instance/database containing the three cleaned tables.
-2. Confirm the tables are visible in Object Explorer.
-3. Open the scripts in the SQL folder and execute them in numeric order.
-4. Check the results against the expected totals in README.md.
-5. Save result screenshots or export selected result grids to CSV for the Results folder.
-6. Before publishing, confirm no private or real institutional data is included.
+1. Clone or download this repository.
+2. Open SSMS 22 and open SQL\00_Create_Database_and_Load_Data.sql.
+3. Replace C:\Path\To\Repository in that script with the folder where
+   you saved the repository, then run it. It creates the
+   Ambike_SQL_Project database and tables and loads the three CSVs.
+   Expected row counts: transactions 660, budget 660, fee collection 36.
+   (Alternatively, use the SSMS "Import Flat File" wizard on each CSV.)
+4. Run scripts 01 to 09 in the SQL folder in numeric order.
+5. Check the outputs against the key results in README.md
+   (revenue ₦630,172,000; expenses ₦431,177,000; surplus ₦198,995,000;
+   margin 31.58%; fee collection 87.46%).
 
-The scripts use dbo.table_name. If your tables are under another schema, replace dbo with that schema.
+The analysis scripts are read-only and use dbo.table_name.
+The dataset is synthetic and created for portfolio demonstration.
