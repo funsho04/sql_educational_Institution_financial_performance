@@ -1,0 +1,661 @@
+﻿transaction_id,transaction_date,financial_month,department,transaction_type,account_category,gl_Account_code,amount_ngn,payment_method,reference
+TXN00001,1/21/2025,2025-01,Primary School,Revenue,Tuition Fees,4001,23187000,Bank Transfer,REF-000001
+TXN00002,1/1/2025,2025-01,Primary School,Revenue,Registration Fees,4002,1090000,Cash,REF-000002
+TXN00003,1/8/2025,2025-01,Primary School,Revenue,Examination Fees,4003,695000,POS,REF-000003
+TXN00004,1/5/2025,2025-01,Primary School,Revenue,Transport Fees,4004,1719000,Bank Transfer,REF-000004
+TXN00005,1/22/2025,2025-01,Primary School,Revenue,Other Income,4006,301000,Bank Transfer,REF-000005
+TXN00006,1/19/2025,2025-01,Primary School,Expense,Staff Salaries,5001,9393000,Direct Debit,REF-000006
+TXN00007,1/2/2025,2025-01,Primary School,Expense,Utilities,5002,862000,Bank Transfer,REF-000007
+TXN00008,1/3/2025,2025-01,Primary School,Expense,Learning Materials,5003,1081000,POS,REF-000008
+TXN00009,1/8/2025,2025-01,Primary School,Expense,Transport Operations,5004,594000,Bank Transfer,REF-000009
+TXN00010,1/18/2025,2025-01,Primary School,Expense,Repairs & Maintenance,5005,377000,POS,REF-000010
+TXN00011,1/23/2025,2025-01,Primary School,Expense,ICT Costs,5006,297000,Direct Debit,REF-000011
+TXN00012,1/8/2025,2025-01,Primary School,Expense,Administrative Expenses,5007,475000,Direct Debit,REF-000012
+TXN00013,1/19/2025,2025-01,Primary School,Expense,Marketing,5008,223000,Cash,REF-000013
+TXN00014,1/26/2025,2025-01,Junior Secondary,Revenue,Tuition Fees,4001,15501000,Bank Transfer,REF-000014
+TXN00015,1/25/2025,2025-01,Junior Secondary,Revenue,Registration Fees,4002,773000,POS,REF-000015
+TXN00016,1/23/2025,2025-01,Junior Secondary,Revenue,Examination Fees,4003,567000,Online Payment,REF-000016
+TXN00017,1/11/2025,2025-01,Junior Secondary,Revenue,Transport Fees,4004,1094000,Cash,REF-000017
+TXN00018,1/5/2025,2025-01,Junior Secondary,Revenue,Other Income,4006,223000,POS,REF-000018
+TXN00019,1/25/2025,2025-01,Junior Secondary,Expense,Staff Salaries,5001,7534000,Cash,REF-000019
+TXN00020,1/4/2025,2025-01,Junior Secondary,Expense,Utilities,5002,630000,Bank Transfer,REF-000020
+TXN00021,1/13/2025,2025-01,Junior Secondary,Expense,Learning Materials,5003,923000,Bank Transfer,REF-000021
+TXN00022,1/12/2025,2025-01,Junior Secondary,Expense,Transport Operations,5004,482000,Cash,REF-000022
+TXN00023,1/20/2025,2025-01,Junior Secondary,Expense,Repairs & Maintenance,5005,318000,Cash,REF-000023
+TXN00024,1/26/2025,2025-01,Junior Secondary,Expense,ICT Costs,5006,247000,Bank Transfer,REF-000024
+TXN00025,1/24/2025,2025-01,Junior Secondary,Expense,Administrative Expenses,5007,414000,Direct Debit,REF-000025
+TXN00026,1/18/2025,2025-01,Junior Secondary,Expense,Marketing,5008,184000,Bank Transfer,REF-000026
+TXN00027,1/13/2025,2025-01,Senior Secondary,Revenue,Tuition Fees,4001,14627000,Bank Transfer,REF-000027
+TXN00028,1/18/2025,2025-01,Senior Secondary,Revenue,Registration Fees,4002,809000,Cash,REF-000028
+TXN00029,1/21/2025,2025-01,Senior Secondary,Revenue,Examination Fees,4003,613000,Cash,REF-000029
+TXN00030,1/19/2025,2025-01,Senior Secondary,Revenue,Transport Fees,4004,960000,POS,REF-000030
+TXN00031,1/23/2025,2025-01,Senior Secondary,Revenue,Other Income,4006,260000,Bank Transfer,REF-000031
+TXN00032,1/2/2025,2025-01,Senior Secondary,Expense,Staff Salaries,5001,8200000,POS,REF-000032
+TXN00033,1/25/2025,2025-01,Senior Secondary,Expense,Utilities,5002,658000,Cash,REF-000033
+TXN00034,1/3/2025,2025-01,Senior Secondary,Expense,Learning Materials,5003,862000,POS,REF-000034
+TXN00035,1/4/2025,2025-01,Senior Secondary,Expense,Transport Operations,5004,446000,Direct Debit,REF-000035
+TXN00036,1/9/2025,2025-01,Senior Secondary,Expense,Repairs & Maintenance,5005,319000,Direct Debit,REF-000036
+TXN00037,1/21/2025,2025-01,Senior Secondary,Expense,ICT Costs,5006,346000,Cash,REF-000037
+TXN00038,1/6/2025,2025-01,Senior Secondary,Expense,Administrative Expenses,5007,359000,Cash,REF-000038
+TXN00039,1/12/2025,2025-01,Senior Secondary,Expense,Marketing,5008,181000,POS,REF-000039
+TXN00040,1/22/2025,2025-01,Administration,Expense,Staff Salaries,5001,3823000,Cash,REF-000040
+TXN00041,1/23/2025,2025-01,Administration,Expense,Utilities,5002,533000,Bank Transfer,REF-000041
+TXN00042,1/20/2025,2025-01,Administration,Expense,Learning Materials,5003,111000,POS,REF-000042
+TXN00043,1/18/2025,2025-01,Administration,Expense,Transport Operations,5004,121000,POS,REF-000043
+TXN00044,1/6/2025,2025-01,Administration,Expense,Repairs & Maintenance,5005,420000,Direct Debit,REF-000044
+TXN00045,1/13/2025,2025-01,Administration,Expense,ICT Costs,5006,336000,Cash,REF-000045
+TXN00046,1/21/2025,2025-01,Administration,Expense,Administrative Expenses,5007,996000,POS,REF-000046
+TXN00047,1/22/2025,2025-01,Administration,Expense,Marketing,5008,357000,Cash,REF-000047
+TXN00048,1/25/2025,2025-01,ICT & E-Learning,Revenue,Other Income,4006,452000,Bank Transfer,REF-000048
+TXN00049,1/8/2025,2025-01,ICT & E-Learning,Expense,Staff Salaries,5001,1181000,Bank Transfer,REF-000049
+TXN00050,1/26/2025,2025-01,ICT & E-Learning,Expense,Utilities,5002,198000,Cash,REF-000050
+TXN00051,1/13/2025,2025-01,ICT & E-Learning,Expense,Learning Materials,5003,149000,Cash,REF-000051
+TXN00052,1/3/2025,2025-01,ICT & E-Learning,Expense,Repairs & Maintenance,5005,143000,POS,REF-000052
+TXN00053,1/19/2025,2025-01,ICT & E-Learning,Expense,ICT Costs,5006,822000,Cash,REF-000053
+TXN00054,1/7/2025,2025-01,ICT & E-Learning,Expense,Administrative Expenses,5007,113000,Direct Debit,REF-000054
+TXN00055,1/13/2025,2025-01,ICT & E-Learning,Expense,Marketing,5008,155000,Direct Debit,REF-000055
+TXN00056,2/5/2025,2025-02,Primary School,Revenue,Tuition Fees,4001,19506000,Cash,REF-000056
+TXN00057,2/5/2025,2025-02,Primary School,Revenue,Registration Fees,4002,861000,POS,REF-000057
+TXN00058,2/24/2025,2025-02,Primary School,Revenue,Examination Fees,4003,542000,Cash,REF-000058
+TXN00059,2/24/2025,2025-02,Primary School,Revenue,Transport Fees,4004,1328000,Online Payment,REF-000059
+TXN00060,2/19/2025,2025-02,Primary School,Revenue,Other Income,4006,264000,Online Payment,REF-000060
+TXN00061,2/12/2025,2025-02,Primary School,Expense,Staff Salaries,5001,7610000,POS,REF-000061
+TXN00062,2/5/2025,2025-02,Primary School,Expense,Utilities,5002,645000,Direct Debit,REF-000062
+TXN00063,2/3/2025,2025-02,Primary School,Expense,Learning Materials,5003,800000,Bank Transfer,REF-000063
+TXN00064,2/4/2025,2025-02,Primary School,Expense,Transport Operations,5004,468000,POS,REF-000064
+TXN00065,2/21/2025,2025-02,Primary School,Expense,Repairs & Maintenance,5005,314000,POS,REF-000065
+TXN00066,2/26/2025,2025-02,Primary School,Expense,ICT Costs,5006,269000,Direct Debit,REF-000066
+TXN00067,2/20/2025,2025-02,Primary School,Expense,Administrative Expenses,5007,399000,Bank Transfer,REF-000067
+TXN00068,2/13/2025,2025-02,Primary School,Expense,Marketing,5008,190000,Direct Debit,REF-000068
+TXN00069,2/20/2025,2025-02,Junior Secondary,Revenue,Tuition Fees,4001,14526000,Online Payment,REF-000069
+TXN00070,2/17/2025,2025-02,Junior Secondary,Revenue,Registration Fees,4002,677000,Cash,REF-000070
+TXN00071,2/18/2025,2025-02,Junior Secondary,Revenue,Examination Fees,4003,491000,Bank Transfer,REF-000071
+TXN00072,2/22/2025,2025-02,Junior Secondary,Revenue,Transport Fees,4004,1033000,Bank Transfer,REF-000072
+TXN00073,2/22/2025,2025-02,Junior Secondary,Revenue,Other Income,4006,180000,Cash,REF-000073
+TXN00074,2/25/2025,2025-02,Junior Secondary,Expense,Staff Salaries,5001,7073000,Cash,REF-000074
+TXN00075,2/4/2025,2025-02,Junior Secondary,Expense,Utilities,5002,480000,Cash,REF-000075
+TXN00076,2/14/2025,2025-02,Junior Secondary,Expense,Learning Materials,5003,733000,POS,REF-000076
+TXN00077,2/15/2025,2025-02,Junior Secondary,Expense,Transport Operations,5004,403000,Bank Transfer,REF-000077
+TXN00078,2/24/2025,2025-02,Junior Secondary,Expense,Repairs & Maintenance,5005,256000,Cash,REF-000078
+TXN00079,2/17/2025,2025-02,Junior Secondary,Expense,ICT Costs,5006,222000,POS,REF-000079
+TXN00080,2/17/2025,2025-02,Junior Secondary,Expense,Administrative Expenses,5007,312000,Bank Transfer,REF-000080
+TXN00081,2/21/2025,2025-02,Junior Secondary,Expense,Marketing,5008,148000,Cash,REF-000081
+TXN00082,2/21/2025,2025-02,Senior Secondary,Revenue,Tuition Fees,4001,13091000,POS,REF-000082
+TXN00083,2/5/2025,2025-02,Senior Secondary,Revenue,Registration Fees,4002,705000,Cash,REF-000083
+TXN00084,2/25/2025,2025-02,Senior Secondary,Revenue,Examination Fees,4003,507000,POS,REF-000084
+TXN00085,2/18/2025,2025-02,Senior Secondary,Revenue,Transport Fees,4004,767000,Bank Transfer,REF-000085
+TXN00086,2/20/2025,2025-02,Senior Secondary,Revenue,Other Income,4006,215000,Cash,REF-000086
+TXN00087,2/16/2025,2025-02,Senior Secondary,Expense,Staff Salaries,5001,6420000,Bank Transfer,REF-000087
+TXN00088,2/4/2025,2025-02,Senior Secondary,Expense,Utilities,5002,551000,Cash,REF-000088
+TXN00089,2/26/2025,2025-02,Senior Secondary,Expense,Learning Materials,5003,730000,Cash,REF-000089
+TXN00090,2/8/2025,2025-02,Senior Secondary,Expense,Transport Operations,5004,361000,Bank Transfer,REF-000090
+TXN00091,2/8/2025,2025-02,Senior Secondary,Expense,Repairs & Maintenance,5005,282000,Bank Transfer,REF-000091
+TXN00092,2/3/2025,2025-02,Senior Secondary,Expense,ICT Costs,5006,296000,Direct Debit,REF-000092
+TXN00093,2/3/2025,2025-02,Senior Secondary,Expense,Administrative Expenses,5007,318000,POS,REF-000093
+TXN00094,2/5/2025,2025-02,Senior Secondary,Expense,Marketing,5008,157000,Direct Debit,REF-000094
+TXN00095,2/18/2025,2025-02,Administration,Expense,Staff Salaries,5001,3039000,POS,REF-000095
+TXN00096,2/9/2025,2025-02,Administration,Expense,Utilities,5002,387000,Direct Debit,REF-000096
+TXN00097,2/7/2025,2025-02,Administration,Expense,Learning Materials,5003,92000,POS,REF-000097
+TXN00098,2/23/2025,2025-02,Administration,Expense,Transport Operations,5004,102000,Cash,REF-000098
+TXN00099,2/13/2025,2025-02,Administration,Expense,Repairs & Maintenance,5005,351000,Cash,REF-000099
+TXN00100,2/15/2025,2025-02,Administration,Expense,ICT Costs,5006,297000,Direct Debit,REF-000100
+TXN00101,2/4/2025,2025-02,Administration,Expense,Administrative Expenses,5007,785000,POS,REF-000101
+TXN00102,2/8/2025,2025-02,Administration,Expense,Marketing,5008,294000,Bank Transfer,REF-000102
+TXN00103,2/11/2025,2025-02,ICT & E-Learning,Revenue,Other Income,4006,344000,Bank Transfer,REF-000103
+TXN00104,2/19/2025,2025-02,ICT & E-Learning,Expense,Staff Salaries,5001,910000,POS,REF-000104
+TXN00105,2/19/2025,2025-02,ICT & E-Learning,Expense,Utilities,5002,179000,POS,REF-000105
+TXN00106,2/1/2025,2025-02,ICT & E-Learning,Expense,Learning Materials,5003,123000,Bank Transfer,REF-000106
+TXN00107,2/23/2025,2025-02,ICT & E-Learning,Expense,Repairs & Maintenance,5005,133000,Bank Transfer,REF-000107
+TXN00108,2/8/2025,2025-02,ICT & E-Learning,Expense,ICT Costs,5006,708000,Bank Transfer,REF-000108
+TXN00109,2/2/2025,2025-02,ICT & E-Learning,Expense,Administrative Expenses,5007,91000,Cash,REF-000109
+TXN00110,2/3/2025,2025-02,ICT & E-Learning,Expense,Marketing,5008,120000,POS,REF-000110
+TXN00111,3/9/2025,2025-03,Primary School,Revenue,Tuition Fees,4001,16647000,Online Payment,REF-000111
+TXN00112,3/7/2025,2025-03,Primary School,Revenue,Registration Fees,4002,904000,POS,REF-000112
+TXN00113,3/24/2025,2025-03,Primary School,Revenue,Examination Fees,4003,555000,Online Payment,REF-000113
+TXN00114,3/8/2025,2025-03,Primary School,Revenue,Transport Fees,4004,1485000,Online Payment,REF-000114
+TXN00115,3/26/2025,2025-03,Primary School,Revenue,Other Income,4006,249000,Online Payment,REF-000115
+TXN00116,3/7/2025,2025-03,Primary School,Expense,Staff Salaries,5001,7961000,Bank Transfer,REF-000116
+TXN00117,3/4/2025,2025-03,Primary School,Expense,Utilities,5002,651000,Direct Debit,REF-000117
+TXN00118,3/12/2025,2025-03,Primary School,Expense,Learning Materials,5003,799000,Direct Debit,REF-000118
+TXN00119,3/14/2025,2025-03,Primary School,Expense,Transport Operations,5004,534000,Direct Debit,REF-000119
+TXN00120,3/24/2025,2025-03,Primary School,Expense,Repairs & Maintenance,5005,314000,Bank Transfer,REF-000120
+TXN00121,3/22/2025,2025-03,Primary School,Expense,ICT Costs,5006,262000,Bank Transfer,REF-000121
+TXN00122,3/2/2025,2025-03,Primary School,Expense,Administrative Expenses,5007,382000,Direct Debit,REF-000122
+TXN00123,3/24/2025,2025-03,Primary School,Expense,Marketing,5008,195000,Cash,REF-000123
+TXN00124,3/26/2025,2025-03,Junior Secondary,Revenue,Tuition Fees,4001,13184000,Bank Transfer,REF-000124
+TXN00125,3/8/2025,2025-03,Junior Secondary,Revenue,Registration Fees,4002,727000,POS,REF-000125
+TXN00126,3/7/2025,2025-03,Junior Secondary,Revenue,Examination Fees,4003,541000,Online Payment,REF-000126
+TXN00127,3/5/2025,2025-03,Junior Secondary,Revenue,Transport Fees,4004,904000,Online Payment,REF-000127
+TXN00128,3/6/2025,2025-03,Junior Secondary,Revenue,Other Income,4006,175000,Cash,REF-000128
+TXN00129,3/15/2025,2025-03,Junior Secondary,Expense,Staff Salaries,5001,6562000,POS,REF-000129
+TXN00130,3/3/2025,2025-03,Junior Secondary,Expense,Utilities,5002,547000,Direct Debit,REF-000130
+TXN00131,3/26/2025,2025-03,Junior Secondary,Expense,Learning Materials,5003,643000,Bank Transfer,REF-000131
+TXN00132,3/2/2025,2025-03,Junior Secondary,Expense,Transport Operations,5004,403000,Bank Transfer,REF-000132
+TXN00133,3/3/2025,2025-03,Junior Secondary,Expense,Repairs & Maintenance,5005,246000,POS,REF-000133
+TXN00134,3/6/2025,2025-03,Junior Secondary,Expense,ICT Costs,5006,227000,Direct Debit,REF-000134
+TXN00135,3/16/2025,2025-03,Junior Secondary,Expense,Administrative Expenses,5007,334000,Direct Debit,REF-000135
+TXN00136,3/7/2025,2025-03,Junior Secondary,Expense,Marketing,5008,163000,Direct Debit,REF-000136
+TXN00137,3/2/2025,2025-03,Senior Secondary,Revenue,Tuition Fees,4001,12322000,POS,REF-000137
+TXN00138,3/13/2025,2025-03,Senior Secondary,Revenue,Registration Fees,4002,642000,Bank Transfer,REF-000138
+TXN00139,3/13/2025,2025-03,Senior Secondary,Revenue,Examination Fees,4003,547000,Cash,REF-000139
+TXN00140,3/26/2025,2025-03,Senior Secondary,Revenue,Transport Fees,4004,750000,Online Payment,REF-000140
+TXN00141,3/10/2025,2025-03,Senior Secondary,Revenue,Other Income,4006,224000,Online Payment,REF-000141
+TXN00142,3/23/2025,2025-03,Senior Secondary,Expense,Staff Salaries,5001,6565000,Direct Debit,REF-000142
+TXN00143,3/5/2025,2025-03,Senior Secondary,Expense,Utilities,5002,494000,POS,REF-000143
+TXN00144,3/10/2025,2025-03,Senior Secondary,Expense,Learning Materials,5003,761000,POS,REF-000144
+TXN00145,3/2/2025,2025-03,Senior Secondary,Expense,Transport Operations,5004,356000,Bank Transfer,REF-000145
+TXN00146,3/24/2025,2025-03,Senior Secondary,Expense,Repairs & Maintenance,5005,293000,Cash,REF-000146
+TXN00147,3/2/2025,2025-03,Senior Secondary,Expense,ICT Costs,5006,262000,Bank Transfer,REF-000147
+TXN00148,3/19/2025,2025-03,Senior Secondary,Expense,Administrative Expenses,5007,307000,Direct Debit,REF-000148
+TXN00149,3/17/2025,2025-03,Senior Secondary,Expense,Marketing,5008,165000,POS,REF-000149
+TXN00150,3/2/2025,2025-03,Administration,Expense,Staff Salaries,5001,3163000,Bank Transfer,REF-000150
+TXN00151,3/6/2025,2025-03,Administration,Expense,Utilities,5002,427000,Bank Transfer,REF-000151
+TXN00152,3/20/2025,2025-03,Administration,Expense,Learning Materials,5003,92000,Bank Transfer,REF-000152
+TXN00153,3/22/2025,2025-03,Administration,Expense,Transport Operations,5004,97000,POS,REF-000153
+TXN00154,3/13/2025,2025-03,Administration,Expense,Repairs & Maintenance,5005,356000,Bank Transfer,REF-000154
+TXN00155,3/19/2025,2025-03,Administration,Expense,ICT Costs,5006,306000,POS,REF-000155
+TXN00156,3/19/2025,2025-03,Administration,Expense,Administrative Expenses,5007,820000,Bank Transfer,REF-000156
+TXN00157,3/20/2025,2025-03,Administration,Expense,Marketing,5008,332000,Bank Transfer,REF-000157
+TXN00158,3/14/2025,2025-03,ICT & E-Learning,Revenue,Other Income,4006,361000,Cash,REF-000158
+TXN00159,3/9/2025,2025-03,ICT & E-Learning,Expense,Staff Salaries,5001,891000,POS,REF-000159
+TXN00160,3/22/2025,2025-03,ICT & E-Learning,Expense,Utilities,5002,187000,Cash,REF-000160
+TXN00161,3/8/2025,2025-03,ICT & E-Learning,Expense,Learning Materials,5003,114000,Cash,REF-000161
+TXN00162,3/13/2025,2025-03,ICT & E-Learning,Expense,Repairs & Maintenance,5005,126000,POS,REF-000162
+TXN00163,3/22/2025,2025-03,ICT & E-Learning,Expense,ICT Costs,5006,748000,Cash,REF-000163
+TXN00164,3/15/2025,2025-03,ICT & E-Learning,Expense,Administrative Expenses,5007,86000,Cash,REF-000164
+TXN00165,3/25/2025,2025-03,ICT & E-Learning,Expense,Marketing,5008,127000,Bank Transfer,REF-000165
+TXN00166,4/1/2025,2025-04,Primary School,Revenue,Tuition Fees,4001,13745000,Online Payment,REF-000166
+TXN00167,4/20/2025,2025-04,Primary School,Revenue,Registration Fees,4002,683000,Bank Transfer,REF-000167
+TXN00168,4/3/2025,2025-04,Primary School,Revenue,Examination Fees,4003,441000,POS,REF-000168
+TXN00169,4/17/2025,2025-04,Primary School,Revenue,Transport Fees,4004,932000,Cash,REF-000169
+TXN00170,4/5/2025,2025-04,Primary School,Revenue,Other Income,4006,174000,Cash,REF-000170
+TXN00171,4/3/2025,2025-04,Primary School,Expense,Staff Salaries,5001,5373000,POS,REF-000171
+TXN00172,4/12/2025,2025-04,Primary School,Expense,Utilities,5002,450000,Cash,REF-000172
+TXN00173,4/6/2025,2025-04,Primary School,Expense,Learning Materials,5003,613000,Direct Debit,REF-000173
+TXN00174,4/18/2025,2025-04,Primary School,Expense,Transport Operations,5004,369000,Cash,REF-000174
+TXN00175,4/20/2025,2025-04,Primary School,Expense,Repairs & Maintenance,5005,221000,Bank Transfer,REF-000175
+TXN00176,4/22/2025,2025-04,Primary School,Expense,ICT Costs,5006,189000,Cash,REF-000176
+TXN00177,4/22/2025,2025-04,Primary School,Expense,Administrative Expenses,5007,290000,Bank Transfer,REF-000177
+TXN00178,4/5/2025,2025-04,Primary School,Expense,Marketing,5008,141000,Cash,REF-000178
+TXN00179,4/4/2025,2025-04,Junior Secondary,Revenue,Tuition Fees,4001,10166000,Bank Transfer,REF-000179
+TXN00180,4/24/2025,2025-04,Junior Secondary,Revenue,Registration Fees,4002,585000,POS,REF-000180
+TXN00181,4/9/2025,2025-04,Junior Secondary,Revenue,Examination Fees,4003,361000,Cash,REF-000181
+TXN00182,4/20/2025,2025-04,Junior Secondary,Revenue,Transport Fees,4004,658000,POS,REF-000182
+TXN00183,4/23/2025,2025-04,Junior Secondary,Revenue,Other Income,4006,123000,Cash,REF-000183
+TXN00184,4/7/2025,2025-04,Junior Secondary,Expense,Staff Salaries,5001,4833000,Cash,REF-000184
+TXN00185,4/17/2025,2025-04,Junior Secondary,Expense,Utilities,5002,401000,Direct Debit,REF-000185
+TXN00186,4/9/2025,2025-04,Junior Secondary,Expense,Learning Materials,5003,527000,Bank Transfer,REF-000186
+TXN00187,4/3/2025,2025-04,Junior Secondary,Expense,Transport Operations,5004,297000,Direct Debit,REF-000187
+TXN00188,4/9/2025,2025-04,Junior Secondary,Expense,Repairs & Maintenance,5005,188000,Bank Transfer,REF-000188
+TXN00189,4/1/2025,2025-04,Junior Secondary,Expense,ICT Costs,5006,152000,Cash,REF-000189
+TXN00190,4/25/2025,2025-04,Junior Secondary,Expense,Administrative Expenses,5007,232000,POS,REF-000190
+TXN00191,4/21/2025,2025-04,Junior Secondary,Expense,Marketing,5008,106000,Cash,REF-000191
+TXN00192,4/6/2025,2025-04,Senior Secondary,Revenue,Tuition Fees,4001,9737000,Online Payment,REF-000192
+TXN00193,4/18/2025,2025-04,Senior Secondary,Revenue,Registration Fees,4002,478000,Online Payment,REF-000193
+TXN00194,4/18/2025,2025-04,Senior Secondary,Revenue,Examination Fees,4003,352000,Bank Transfer,REF-000194
+TXN00195,4/4/2025,2025-04,Senior Secondary,Revenue,Transport Fees,4004,587000,Bank Transfer,REF-000195
+TXN00196,4/23/2025,2025-04,Senior Secondary,Revenue,Other Income,4006,163000,POS,REF-000196
+TXN00197,4/18/2025,2025-04,Senior Secondary,Expense,Staff Salaries,5001,4204000,Bank Transfer,REF-000197
+TXN00198,4/12/2025,2025-04,Senior Secondary,Expense,Utilities,5002,394000,POS,REF-000198
+TXN00199,4/14/2025,2025-04,Senior Secondary,Expense,Learning Materials,5003,545000,POS,REF-000199
+TXN00200,4/2/2025,2025-04,Senior Secondary,Expense,Transport Operations,5004,238000,Cash,REF-000200
+TXN00201,4/12/2025,2025-04,Senior Secondary,Expense,Repairs & Maintenance,5005,207000,Bank Transfer,REF-000201
+TXN00202,4/12/2025,2025-04,Senior Secondary,Expense,ICT Costs,5006,209000,POS,REF-000202
+TXN00203,4/22/2025,2025-04,Senior Secondary,Expense,Administrative Expenses,5007,253000,POS,REF-000203
+TXN00204,4/22/2025,2025-04,Senior Secondary,Expense,Marketing,5008,123000,Bank Transfer,REF-000204
+TXN00205,4/12/2025,2025-04,Administration,Expense,Staff Salaries,5001,2075000,Direct Debit,REF-000205
+TXN00206,4/20/2025,2025-04,Administration,Expense,Utilities,5002,289000,POS,REF-000206
+TXN00207,4/8/2025,2025-04,Administration,Expense,Learning Materials,5003,67000,POS,REF-000207
+TXN00208,4/26/2025,2025-04,Administration,Expense,Transport Operations,5004,74000,POS,REF-000208
+TXN00209,4/14/2025,2025-04,Administration,Expense,Repairs & Maintenance,5005,261000,Bank Transfer,REF-000209
+TXN00210,4/6/2025,2025-04,Administration,Expense,ICT Costs,5006,263000,Cash,REF-000210
+TXN00211,4/26/2025,2025-04,Administration,Expense,Administrative Expenses,5007,635000,Direct Debit,REF-000211
+TXN00212,4/26/2025,2025-04,Administration,Expense,Marketing,5008,231000,POS,REF-000212
+TXN00213,4/9/2025,2025-04,ICT & E-Learning,Revenue,Other Income,4006,268000,POS,REF-000213
+TXN00214,4/26/2025,2025-04,ICT & E-Learning,Expense,Staff Salaries,5001,713000,Bank Transfer,REF-000214
+TXN00215,4/13/2025,2025-04,ICT & E-Learning,Expense,Utilities,5002,128000,Bank Transfer,REF-000215
+TXN00216,4/16/2025,2025-04,ICT & E-Learning,Expense,Learning Materials,5003,91000,POS,REF-000216
+TXN00217,4/7/2025,2025-04,ICT & E-Learning,Expense,Repairs & Maintenance,5005,83000,Direct Debit,REF-000217
+TXN00218,4/12/2025,2025-04,ICT & E-Learning,Expense,ICT Costs,5006,500000,Cash,REF-000218
+TXN00219,4/26/2025,2025-04,ICT & E-Learning,Expense,Administrative Expenses,5007,63000,POS,REF-000219
+TXN00220,4/8/2025,2025-04,ICT & E-Learning,Expense,Marketing,5008,87000,Bank Transfer,REF-000220
+TXN00221,5/22/2025,2025-05,Primary School,Revenue,Tuition Fees,4001,21105000,POS,REF-000221
+TXN00222,5/13/2025,2025-05,Primary School,Revenue,Registration Fees,4002,817000,Cash,REF-000222
+TXN00223,5/9/2025,2025-05,Primary School,Revenue,Examination Fees,4003,578000,Bank Transfer,REF-000223
+TXN00224,5/25/2025,2025-05,Primary School,Revenue,Transport Fees,4004,1199000,Cash,REF-000224
+TXN00225,5/12/2025,2025-05,Primary School,Revenue,Other Income,4006,246000,Online Payment,REF-000225
+TXN00226,5/22/2025,2025-05,Primary School,Expense,Staff Salaries,5001,8333000,Cash,REF-000226
+TXN00227,5/1/2025,2025-05,Primary School,Expense,Utilities,5002,658000,Bank Transfer,REF-000227
+TXN00228,5/9/2025,2025-05,Primary School,Expense,Learning Materials,5003,806000,POS,REF-000228
+TXN00229,5/19/2025,2025-05,Primary School,Expense,Transport Operations,5004,484000,Cash,REF-000229
+TXN00230,5/2/2025,2025-05,Primary School,Expense,Repairs & Maintenance,5005,314000,Bank Transfer,REF-000230
+TXN00231,5/20/2025,2025-05,Primary School,Expense,ICT Costs,5006,242000,Direct Debit,REF-000231
+TXN00232,5/12/2025,2025-05,Primary School,Expense,Administrative Expenses,5007,408000,Cash,REF-000232
+TXN00233,5/14/2025,2025-05,Primary School,Expense,Marketing,5008,182000,Bank Transfer,REF-000233
+TXN00234,5/13/2025,2025-05,Junior Secondary,Revenue,Tuition Fees,4001,13855000,POS,REF-000234
+TXN00235,5/9/2025,2025-05,Junior Secondary,Revenue,Registration Fees,4002,792000,Bank Transfer,REF-000235
+TXN00236,5/23/2025,2025-05,Junior Secondary,Revenue,Examination Fees,4003,503000,Online Payment,REF-000236
+TXN00237,5/1/2025,2025-05,Junior Secondary,Revenue,Transport Fees,4004,854000,POS,REF-000237
+TXN00238,5/12/2025,2025-05,Junior Secondary,Revenue,Other Income,4006,184000,Online Payment,REF-000238
+TXN00239,5/3/2025,2025-05,Junior Secondary,Expense,Staff Salaries,5001,6314000,Cash,REF-000239
+TXN00240,5/20/2025,2025-05,Junior Secondary,Expense,Utilities,5002,591000,Cash,REF-000240
+TXN00241,5/22/2025,2025-05,Junior Secondary,Expense,Learning Materials,5003,675000,Bank Transfer,REF-000241
+TXN00242,5/24/2025,2025-05,Junior Secondary,Expense,Transport Operations,5004,401000,Cash,REF-000242
+TXN00243,5/17/2025,2025-05,Junior Secondary,Expense,Repairs & Maintenance,5005,269000,Cash,REF-000243
+TXN00244,5/22/2025,2025-05,Junior Secondary,Expense,ICT Costs,5006,232000,Direct Debit,REF-000244
+TXN00245,5/11/2025,2025-05,Junior Secondary,Expense,Administrative Expenses,5007,330000,Direct Debit,REF-000245
+TXN00246,5/23/2025,2025-05,Junior Secondary,Expense,Marketing,5008,148000,Cash,REF-000246
+TXN00247,5/18/2025,2025-05,Senior Secondary,Revenue,Tuition Fees,4001,12615000,POS,REF-000247
+TXN00248,5/7/2025,2025-05,Senior Secondary,Revenue,Registration Fees,4002,634000,Online Payment,REF-000248
+TXN00249,5/22/2025,2025-05,Senior Secondary,Revenue,Examination Fees,4003,577000,Online Payment,REF-000249
+TXN00250,5/22/2025,2025-05,Senior Secondary,Revenue,Transport Fees,4004,828000,POS,REF-000250
+TXN00251,5/20/2025,2025-05,Senior Secondary,Revenue,Other Income,4006,207000,Cash,REF-000251
+TXN00252,5/13/2025,2025-05,Senior Secondary,Expense,Staff Salaries,5001,6459000,Bank Transfer,REF-000252
+TXN00253,5/10/2025,2025-05,Senior Secondary,Expense,Utilities,5002,608000,Cash,REF-000253
+TXN00254,5/7/2025,2025-05,Senior Secondary,Expense,Learning Materials,5003,799000,Direct Debit,REF-000254
+TXN00255,5/26/2025,2025-05,Senior Secondary,Expense,Transport Operations,5004,323000,Cash,REF-000255
+TXN00256,5/15/2025,2025-05,Senior Secondary,Expense,Repairs & Maintenance,5005,275000,Direct Debit,REF-000256
+TXN00257,5/15/2025,2025-05,Senior Secondary,Expense,ICT Costs,5006,302000,POS,REF-000257
+TXN00258,5/17/2025,2025-05,Senior Secondary,Expense,Administrative Expenses,5007,320000,Direct Debit,REF-000258
+TXN00259,5/26/2025,2025-05,Senior Secondary,Expense,Marketing,5008,165000,POS,REF-000259
+TXN00260,5/22/2025,2025-05,Administration,Expense,Staff Salaries,5001,3258000,Bank Transfer,REF-000260
+TXN00261,5/10/2025,2025-05,Administration,Expense,Utilities,5002,402000,Cash,REF-000261
+TXN00262,5/3/2025,2025-05,Administration,Expense,Learning Materials,5003,90000,POS,REF-000262
+TXN00263,5/22/2025,2025-05,Administration,Expense,Transport Operations,5004,83000,Cash,REF-000263
+TXN00264,5/8/2025,2025-05,Administration,Expense,Repairs & Maintenance,5005,333000,POS,REF-000264
+TXN00265,5/5/2025,2025-05,Administration,Expense,ICT Costs,5006,298000,Bank Transfer,REF-000265
+TXN00266,5/2/2025,2025-05,Administration,Expense,Administrative Expenses,5007,798000,POS,REF-000266
+TXN00267,5/16/2025,2025-05,Administration,Expense,Marketing,5008,330000,Bank Transfer,REF-000267
+TXN00268,5/15/2025,2025-05,ICT & E-Learning,Revenue,Other Income,4006,326000,Online Payment,REF-000268
+TXN00269,5/21/2025,2025-05,ICT & E-Learning,Expense,Staff Salaries,5001,934000,POS,REF-000269
+TXN00270,5/23/2025,2025-05,ICT & E-Learning,Expense,Utilities,5002,183000,Direct Debit,REF-000270
+TXN00271,5/16/2025,2025-05,ICT & E-Learning,Expense,Learning Materials,5003,131000,Direct Debit,REF-000271
+TXN00272,5/8/2025,2025-05,ICT & E-Learning,Expense,Repairs & Maintenance,5005,111000,POS,REF-000272
+TXN00273,5/21/2025,2025-05,ICT & E-Learning,Expense,ICT Costs,5006,751000,Bank Transfer,REF-000273
+TXN00274,5/25/2025,2025-05,ICT & E-Learning,Expense,Administrative Expenses,5007,91000,Bank Transfer,REF-000274
+TXN00275,5/25/2025,2025-05,ICT & E-Learning,Expense,Marketing,5008,114000,Direct Debit,REF-000275
+TXN00276,6/8/2025,2025-06,Primary School,Revenue,Tuition Fees,4001,19255000,POS,REF-000276
+TXN00277,6/26/2025,2025-06,Primary School,Revenue,Registration Fees,4002,924000,Online Payment,REF-000277
+TXN00278,6/2/2025,2025-06,Primary School,Revenue,Examination Fees,4003,540000,POS,REF-000278
+TXN00279,6/4/2025,2025-06,Primary School,Revenue,Transport Fees,4004,1325000,Online Payment,REF-000279
+TXN00280,6/5/2025,2025-06,Primary School,Revenue,Other Income,4006,248000,Online Payment,REF-000280
+TXN00281,6/22/2025,2025-06,Primary School,Expense,Staff Salaries,5001,7927000,Cash,REF-000281
+TXN00282,6/25/2025,2025-06,Primary School,Expense,Utilities,5002,680000,Direct Debit,REF-000282
+TXN00283,6/20/2025,2025-06,Primary School,Expense,Learning Materials,5003,933000,Direct Debit,REF-000283
+TXN00284,6/18/2025,2025-06,Primary School,Expense,Transport Operations,5004,471000,Direct Debit,REF-000284
+TXN00285,6/6/2025,2025-06,Primary School,Expense,Repairs & Maintenance,5005,339000,Direct Debit,REF-000285
+TXN00286,6/15/2025,2025-06,Primary School,Expense,ICT Costs,5006,225000,Cash,REF-000286
+TXN00287,6/25/2025,2025-06,Primary School,Expense,Administrative Expenses,5007,401000,POS,REF-000287
+TXN00288,6/21/2025,2025-06,Primary School,Expense,Marketing,5008,188000,Cash,REF-000288
+TXN00289,6/25/2025,2025-06,Junior Secondary,Revenue,Tuition Fees,4001,14636000,Online Payment,REF-000289
+TXN00290,6/21/2025,2025-06,Junior Secondary,Revenue,Registration Fees,4002,686000,POS,REF-000290
+TXN00291,6/9/2025,2025-06,Junior Secondary,Revenue,Examination Fees,4003,482000,Online Payment,REF-000291
+TXN00292,6/3/2025,2025-06,Junior Secondary,Revenue,Transport Fees,4004,938000,Cash,REF-000292
+TXN00293,6/8/2025,2025-06,Junior Secondary,Revenue,Other Income,4006,177000,Cash,REF-000293
+TXN00294,6/11/2025,2025-06,Junior Secondary,Expense,Staff Salaries,5001,6872000,Cash,REF-000294
+TXN00295,6/18/2025,2025-06,Junior Secondary,Expense,Utilities,5002,577000,Bank Transfer,REF-000295
+TXN00296,6/5/2025,2025-06,Junior Secondary,Expense,Learning Materials,5003,680000,POS,REF-000296
+TXN00297,6/8/2025,2025-06,Junior Secondary,Expense,Transport Operations,5004,424000,Direct Debit,REF-000297
+TXN00298,6/23/2025,2025-06,Junior Secondary,Expense,Repairs & Maintenance,5005,267000,POS,REF-000298
+TXN00299,6/23/2025,2025-06,Junior Secondary,Expense,ICT Costs,5006,232000,POS,REF-000299
+TXN00300,6/3/2025,2025-06,Junior Secondary,Expense,Administrative Expenses,5007,366000,Direct Debit,REF-000300
+TXN00301,6/14/2025,2025-06,Junior Secondary,Expense,Marketing,5008,145000,Cash,REF-000301
+TXN00302,6/18/2025,2025-06,Senior Secondary,Revenue,Tuition Fees,4001,12592000,Online Payment,REF-000302
+TXN00303,6/14/2025,2025-06,Senior Secondary,Revenue,Registration Fees,4002,687000,Bank Transfer,REF-000303
+TXN00304,6/7/2025,2025-06,Senior Secondary,Revenue,Examination Fees,4003,546000,Online Payment,REF-000304
+TXN00305,6/13/2025,2025-06,Senior Secondary,Revenue,Transport Fees,4004,811000,Bank Transfer,REF-000305
+TXN00306,6/25/2025,2025-06,Senior Secondary,Revenue,Other Income,4006,225000,Online Payment,REF-000306
+TXN00307,6/16/2025,2025-06,Senior Secondary,Expense,Staff Salaries,5001,6594000,Bank Transfer,REF-000307
+TXN00308,6/12/2025,2025-06,Senior Secondary,Expense,Utilities,5002,528000,Cash,REF-000308
+TXN00309,6/25/2025,2025-06,Senior Secondary,Expense,Learning Materials,5003,780000,Direct Debit,REF-000309
+TXN00310,6/14/2025,2025-06,Senior Secondary,Expense,Transport Operations,5004,350000,POS,REF-000310
+TXN00311,6/16/2025,2025-06,Senior Secondary,Expense,Repairs & Maintenance,5005,279000,POS,REF-000311
+TXN00312,6/9/2025,2025-06,Senior Secondary,Expense,ICT Costs,5006,300000,Direct Debit,REF-000312
+TXN00313,6/16/2025,2025-06,Senior Secondary,Expense,Administrative Expenses,5007,348000,Bank Transfer,REF-000313
+TXN00314,6/13/2025,2025-06,Senior Secondary,Expense,Marketing,5008,169000,Cash,REF-000314
+TXN00315,6/22/2025,2025-06,Administration,Expense,Staff Salaries,5001,3356000,Direct Debit,REF-000315
+TXN00316,6/24/2025,2025-06,Administration,Expense,Utilities,5002,425000,POS,REF-000316
+TXN00317,6/15/2025,2025-06,Administration,Expense,Learning Materials,5003,94000,POS,REF-000317
+TXN00318,6/20/2025,2025-06,Administration,Expense,Transport Operations,5004,99000,Bank Transfer,REF-000318
+TXN00319,6/13/2025,2025-06,Administration,Expense,Repairs & Maintenance,5005,360000,Bank Transfer,REF-000319
+TXN00320,6/3/2025,2025-06,Administration,Expense,ICT Costs,5006,301000,Direct Debit,REF-000320
+TXN00321,6/5/2025,2025-06,Administration,Expense,Administrative Expenses,5007,863000,Direct Debit,REF-000321
+TXN00322,6/6/2025,2025-06,Administration,Expense,Marketing,5008,313000,Bank Transfer,REF-000322
+TXN00323,6/9/2025,2025-06,ICT & E-Learning,Revenue,Other Income,4006,339000,Online Payment,REF-000323
+TXN00324,6/11/2025,2025-06,ICT & E-Learning,Expense,Staff Salaries,5001,1070000,POS,REF-000324
+TXN00325,6/15/2025,2025-06,ICT & E-Learning,Expense,Utilities,5002,172000,Cash,REF-000325
+TXN00326,6/11/2025,2025-06,ICT & E-Learning,Expense,Learning Materials,5003,113000,Direct Debit,REF-000326
+TXN00327,6/9/2025,2025-06,ICT & E-Learning,Expense,Repairs & Maintenance,5005,129000,Direct Debit,REF-000327
+TXN00328,6/9/2025,2025-06,ICT & E-Learning,Expense,ICT Costs,5006,738000,Bank Transfer,REF-000328
+TXN00329,6/16/2025,2025-06,ICT & E-Learning,Expense,Administrative Expenses,5007,94000,Bank Transfer,REF-000329
+TXN00330,6/24/2025,2025-06,ICT & E-Learning,Expense,Marketing,5008,125000,Bank Transfer,REF-000330
+TXN00331,7/12/2025,2025-07,Primary School,Revenue,Tuition Fees,4001,18820000,POS,REF-000331
+TXN00332,7/21/2025,2025-07,Primary School,Revenue,Registration Fees,4002,871000,Bank Transfer,REF-000332
+TXN00333,7/25/2025,2025-07,Primary School,Revenue,Examination Fees,4003,562000,Bank Transfer,REF-000333
+TXN00334,7/25/2025,2025-07,Primary School,Revenue,Transport Fees,4004,1274000,Bank Transfer,REF-000334
+TXN00335,7/8/2025,2025-07,Primary School,Revenue,Other Income,4006,268000,POS,REF-000335
+TXN00336,7/1/2025,2025-07,Primary School,Expense,Staff Salaries,5001,7830000,POS,REF-000336
+TXN00337,7/8/2025,2025-07,Primary School,Expense,Utilities,5002,628000,POS,REF-000337
+TXN00338,7/16/2025,2025-07,Primary School,Expense,Learning Materials,5003,845000,Bank Transfer,REF-000338
+TXN00339,7/19/2025,2025-07,Primary School,Expense,Transport Operations,5004,517000,POS,REF-000339
+TXN00340,7/15/2025,2025-07,Primary School,Expense,Repairs & Maintenance,5005,294000,Cash,REF-000340
+TXN00341,7/25/2025,2025-07,Primary School,Expense,ICT Costs,5006,242000,Cash,REF-000341
+TXN00342,7/6/2025,2025-07,Primary School,Expense,Administrative Expenses,5007,410000,Bank Transfer,REF-000342
+TXN00343,7/25/2025,2025-07,Primary School,Expense,Marketing,5008,185000,POS,REF-000343
+TXN00344,7/10/2025,2025-07,Junior Secondary,Revenue,Tuition Fees,4001,14053000,Bank Transfer,REF-000344
+TXN00345,7/19/2025,2025-07,Junior Secondary,Revenue,Registration Fees,4002,694000,Bank Transfer,REF-000345
+TXN00346,7/10/2025,2025-07,Junior Secondary,Revenue,Examination Fees,4003,495000,Online Payment,REF-000346
+TXN00347,7/13/2025,2025-07,Junior Secondary,Revenue,Transport Fees,4004,890000,POS,REF-000347
+TXN00348,7/3/2025,2025-07,Junior Secondary,Revenue,Other Income,4006,169000,POS,REF-000348
+TXN00349,7/4/2025,2025-07,Junior Secondary,Expense,Staff Salaries,5001,6318000,Cash,REF-000349
+TXN00350,7/22/2025,2025-07,Junior Secondary,Expense,Utilities,5002,560000,Bank Transfer,REF-000350
+TXN00351,7/26/2025,2025-07,Junior Secondary,Expense,Learning Materials,5003,721000,Bank Transfer,REF-000351
+TXN00352,7/12/2025,2025-07,Junior Secondary,Expense,Transport Operations,5004,438000,Direct Debit,REF-000352
+TXN00353,7/22/2025,2025-07,Junior Secondary,Expense,Repairs & Maintenance,5005,276000,Cash,REF-000353
+TXN00354,7/3/2025,2025-07,Junior Secondary,Expense,ICT Costs,5006,221000,Cash,REF-000354
+TXN00355,7/1/2025,2025-07,Junior Secondary,Expense,Administrative Expenses,5007,354000,Direct Debit,REF-000355
+TXN00356,7/16/2025,2025-07,Junior Secondary,Expense,Marketing,5008,143000,Bank Transfer,REF-000356
+TXN00357,7/14/2025,2025-07,Senior Secondary,Revenue,Tuition Fees,4001,13017000,Cash,REF-000357
+TXN00358,7/21/2025,2025-07,Senior Secondary,Revenue,Registration Fees,4002,651000,Online Payment,REF-000358
+TXN00359,7/23/2025,2025-07,Senior Secondary,Revenue,Examination Fees,4003,539000,POS,REF-000359
+TXN00360,7/14/2025,2025-07,Senior Secondary,Revenue,Transport Fees,4004,777000,POS,REF-000360
+TXN00361,7/24/2025,2025-07,Senior Secondary,Revenue,Other Income,4006,230000,Cash,REF-000361
+TXN00362,7/20/2025,2025-07,Senior Secondary,Expense,Staff Salaries,5001,6694000,Direct Debit,REF-000362
+TXN00363,7/15/2025,2025-07,Senior Secondary,Expense,Utilities,5002,543000,Direct Debit,REF-000363
+TXN00364,7/24/2025,2025-07,Senior Secondary,Expense,Learning Materials,5003,776000,Cash,REF-000364
+TXN00365,7/11/2025,2025-07,Senior Secondary,Expense,Transport Operations,5004,368000,POS,REF-000365
+TXN00366,7/3/2025,2025-07,Senior Secondary,Expense,Repairs & Maintenance,5005,277000,Cash,REF-000366
+TXN00367,7/15/2025,2025-07,Senior Secondary,Expense,ICT Costs,5006,287000,POS,REF-000367
+TXN00368,7/25/2025,2025-07,Senior Secondary,Expense,Administrative Expenses,5007,334000,Direct Debit,REF-000368
+TXN00369,7/19/2025,2025-07,Senior Secondary,Expense,Marketing,5008,163000,Direct Debit,REF-000369
+TXN00370,7/11/2025,2025-07,Administration,Expense,Staff Salaries,5001,3004000,Bank Transfer,REF-000370
+TXN00371,7/16/2025,2025-07,Administration,Expense,Utilities,5002,426000,Cash,REF-000371
+TXN00372,7/6/2025,2025-07,Administration,Expense,Learning Materials,5003,94000,Direct Debit,REF-000372
+TXN00373,7/7/2025,2025-07,Administration,Expense,Transport Operations,5004,109000,Cash,REF-000373
+TXN00374,7/26/2025,2025-07,Administration,Expense,Repairs & Maintenance,5005,373000,Cash,REF-000374
+TXN00375,7/11/2025,2025-07,Administration,Expense,ICT Costs,5006,340000,Cash,REF-000375
+TXN00376,7/20/2025,2025-07,Administration,Expense,Administrative Expenses,5007,824000,Cash,REF-000376
+TXN00377,7/18/2025,2025-07,Administration,Expense,Marketing,5008,318000,Bank Transfer,REF-000377
+TXN00378,7/17/2025,2025-07,ICT & E-Learning,Revenue,Other Income,4006,360000,POS,REF-000378
+TXN00379,7/3/2025,2025-07,ICT & E-Learning,Expense,Staff Salaries,5001,1077000,POS,REF-000379
+TXN00380,7/24/2025,2025-07,ICT & E-Learning,Expense,Utilities,5002,174000,Direct Debit,REF-000380
+TXN00381,7/16/2025,2025-07,ICT & E-Learning,Expense,Learning Materials,5003,116000,POS,REF-000381
+TXN00382,7/23/2025,2025-07,ICT & E-Learning,Expense,Repairs & Maintenance,5005,117000,Direct Debit,REF-000382
+TXN00383,7/21/2025,2025-07,ICT & E-Learning,Expense,ICT Costs,5006,626000,Direct Debit,REF-000383
+TXN00384,7/15/2025,2025-07,ICT & E-Learning,Expense,Administrative Expenses,5007,88000,Bank Transfer,REF-000384
+TXN00385,7/3/2025,2025-07,ICT & E-Learning,Expense,Marketing,5008,116000,Cash,REF-000385
+TXN00386,8/8/2025,2025-08,Primary School,Revenue,Tuition Fees,4001,13712000,Online Payment,REF-000386
+TXN00387,8/23/2025,2025-08,Primary School,Revenue,Registration Fees,4002,674000,POS,REF-000387
+TXN00388,8/10/2025,2025-08,Primary School,Revenue,Examination Fees,4003,446000,Cash,REF-000388
+TXN00389,8/16/2025,2025-08,Primary School,Revenue,Transport Fees,4004,1006000,Cash,REF-000389
+TXN00390,8/14/2025,2025-08,Primary School,Revenue,Other Income,4006,178000,Cash,REF-000390
+TXN00391,8/12/2025,2025-08,Primary School,Expense,Staff Salaries,5001,5413000,Direct Debit,REF-000391
+TXN00392,8/9/2025,2025-08,Primary School,Expense,Utilities,5002,487000,Cash,REF-000392
+TXN00393,8/9/2025,2025-08,Primary School,Expense,Learning Materials,5003,576000,POS,REF-000393
+TXN00394,8/4/2025,2025-08,Primary School,Expense,Transport Operations,5004,402000,POS,REF-000394
+TXN00395,8/11/2025,2025-08,Primary School,Expense,Repairs & Maintenance,5005,233000,Bank Transfer,REF-000395
+TXN00396,8/24/2025,2025-08,Primary School,Expense,ICT Costs,5006,178000,POS,REF-000396
+TXN00397,8/7/2025,2025-08,Primary School,Expense,Administrative Expenses,5007,265000,POS,REF-000397
+TXN00398,8/24/2025,2025-08,Primary School,Expense,Marketing,5008,141000,Direct Debit,REF-000398
+TXN00399,8/9/2025,2025-08,Junior Secondary,Revenue,Tuition Fees,4001,10373000,Cash,REF-000399
+TXN00400,8/4/2025,2025-08,Junior Secondary,Revenue,Registration Fees,4002,550000,POS,REF-000400
+TXN00401,8/10/2025,2025-08,Junior Secondary,Revenue,Examination Fees,4003,322000,POS,REF-000401
+TXN00402,8/12/2025,2025-08,Junior Secondary,Revenue,Transport Fees,4004,675000,POS,REF-000402
+TXN00403,8/10/2025,2025-08,Junior Secondary,Revenue,Other Income,4006,132000,Bank Transfer,REF-000403
+TXN00404,8/23/2025,2025-08,Junior Secondary,Expense,Staff Salaries,5001,4758000,POS,REF-000404
+TXN00405,8/9/2025,2025-08,Junior Secondary,Expense,Utilities,5002,399000,Bank Transfer,REF-000405
+TXN00406,8/2/2025,2025-08,Junior Secondary,Expense,Learning Materials,5003,529000,Cash,REF-000406
+TXN00407,8/23/2025,2025-08,Junior Secondary,Expense,Transport Operations,5004,275000,POS,REF-000407
+TXN00408,8/21/2025,2025-08,Junior Secondary,Expense,Repairs & Maintenance,5005,188000,Direct Debit,REF-000408
+TXN00409,8/4/2025,2025-08,Junior Secondary,Expense,ICT Costs,5006,162000,Bank Transfer,REF-000409
+TXN00410,8/19/2025,2025-08,Junior Secondary,Expense,Administrative Expenses,5007,263000,Cash,REF-000410
+TXN00411,8/16/2025,2025-08,Junior Secondary,Expense,Marketing,5008,114000,Direct Debit,REF-000411
+TXN00412,8/15/2025,2025-08,Senior Secondary,Revenue,Tuition Fees,4001,8828000,Cash,REF-000412
+TXN00413,8/6/2025,2025-08,Senior Secondary,Revenue,Registration Fees,4002,438000,Bank Transfer,REF-000413
+TXN00414,8/9/2025,2025-08,Senior Secondary,Revenue,Examination Fees,4003,409000,Online Payment,REF-000414
+TXN00415,8/4/2025,2025-08,Senior Secondary,Revenue,Transport Fees,4004,599000,Bank Transfer,REF-000415
+TXN00416,8/13/2025,2025-08,Senior Secondary,Revenue,Other Income,4006,155000,Online Payment,REF-000416
+TXN00417,8/3/2025,2025-08,Senior Secondary,Expense,Staff Salaries,5001,4833000,Bank Transfer,REF-000417
+TXN00418,8/5/2025,2025-08,Senior Secondary,Expense,Utilities,5002,397000,POS,REF-000418
+TXN00419,8/26/2025,2025-08,Senior Secondary,Expense,Learning Materials,5003,583000,Cash,REF-000419
+TXN00420,8/3/2025,2025-08,Senior Secondary,Expense,Transport Operations,5004,256000,POS,REF-000420
+TXN00421,8/4/2025,2025-08,Senior Secondary,Expense,Repairs & Maintenance,5005,228000,Direct Debit,REF-000421
+TXN00422,8/20/2025,2025-08,Senior Secondary,Expense,ICT Costs,5006,224000,POS,REF-000422
+TXN00423,8/25/2025,2025-08,Senior Secondary,Expense,Administrative Expenses,5007,238000,Direct Debit,REF-000423
+TXN00424,8/15/2025,2025-08,Senior Secondary,Expense,Marketing,5008,123000,Direct Debit,REF-000424
+TXN00425,8/10/2025,2025-08,Administration,Expense,Staff Salaries,5001,2344000,Direct Debit,REF-000425
+TXN00426,8/10/2025,2025-08,Administration,Expense,Utilities,5002,330000,Bank Transfer,REF-000426
+TXN00427,8/20/2025,2025-08,Administration,Expense,Learning Materials,5003,62000,Bank Transfer,REF-000427
+TXN00428,8/25/2025,2025-08,Administration,Expense,Transport Operations,5004,76000,POS,REF-000428
+TXN00429,8/21/2025,2025-08,Administration,Expense,Repairs & Maintenance,5005,270000,POS,REF-000429
+TXN00430,8/9/2025,2025-08,Administration,Expense,ICT Costs,5006,198000,Bank Transfer,REF-000430
+TXN00431,8/6/2025,2025-08,Administration,Expense,Administrative Expenses,5007,580000,POS,REF-000431
+TXN00432,8/6/2025,2025-08,Administration,Expense,Marketing,5008,194000,Bank Transfer,REF-000432
+TXN00433,8/6/2025,2025-08,ICT & E-Learning,Revenue,Other Income,4006,253000,Bank Transfer,REF-000433
+TXN00434,8/14/2025,2025-08,ICT & E-Learning,Expense,Staff Salaries,5001,721000,Direct Debit,REF-000434
+TXN00435,8/23/2025,2025-08,ICT & E-Learning,Expense,Utilities,5002,142000,Direct Debit,REF-000435
+TXN00436,8/10/2025,2025-08,ICT & E-Learning,Expense,Learning Materials,5003,88000,Bank Transfer,REF-000436
+TXN00437,8/8/2025,2025-08,ICT & E-Learning,Expense,Repairs & Maintenance,5005,95000,Cash,REF-000437
+TXN00438,8/23/2025,2025-08,ICT & E-Learning,Expense,ICT Costs,5006,472000,Cash,REF-000438
+TXN00439,8/23/2025,2025-08,ICT & E-Learning,Expense,Administrative Expenses,5007,60000,Direct Debit,REF-000439
+TXN00440,8/3/2025,2025-08,ICT & E-Learning,Expense,Marketing,5008,87000,POS,REF-000440
+TXN00441,9/9/2025,2025-09,Primary School,Revenue,Tuition Fees,4001,23600000,POS,REF-000441
+TXN00442,9/14/2025,2025-09,Primary School,Revenue,Registration Fees,4002,1122000,Bank Transfer,REF-000442
+TXN00443,9/18/2025,2025-09,Primary School,Revenue,Examination Fees,4003,609000,POS,REF-000443
+TXN00444,9/21/2025,2025-09,Primary School,Revenue,Transport Fees,4004,1616000,POS,REF-000444
+TXN00445,9/9/2025,2025-09,Primary School,Revenue,Other Income,4006,290000,POS,REF-000445
+TXN00446,9/3/2025,2025-09,Primary School,Expense,Staff Salaries,5001,10024000,Bank Transfer,REF-000446
+TXN00447,9/6/2025,2025-09,Primary School,Expense,Utilities,5002,822000,Cash,REF-000447
+TXN00448,9/20/2025,2025-09,Primary School,Expense,Learning Materials,5003,999000,Cash,REF-000448
+TXN00449,9/15/2025,2025-09,Primary School,Expense,Transport Operations,5004,602000,Bank Transfer,REF-000449
+TXN00450,9/15/2025,2025-09,Primary School,Expense,Repairs & Maintenance,5005,350000,Cash,REF-000450
+TXN00451,9/23/2025,2025-09,Primary School,Expense,ICT Costs,5006,309000,Direct Debit,REF-000451
+TXN00452,9/9/2025,2025-09,Primary School,Expense,Administrative Expenses,5007,522000,Direct Debit,REF-000452
+TXN00453,9/15/2025,2025-09,Primary School,Expense,Marketing,5008,211000,Bank Transfer,REF-000453
+TXN00454,9/20/2025,2025-09,Junior Secondary,Revenue,Tuition Fees,4001,18232000,Bank Transfer,REF-000454
+TXN00455,9/14/2025,2025-09,Junior Secondary,Revenue,Registration Fees,4002,849000,Cash,REF-000455
+TXN00456,9/20/2025,2025-09,Junior Secondary,Revenue,Examination Fees,4003,574000,Cash,REF-000456
+TXN00457,9/1/2025,2025-09,Junior Secondary,Revenue,Transport Fees,4004,1180000,Bank Transfer,REF-000457
+TXN00458,9/8/2025,2025-09,Junior Secondary,Revenue,Other Income,4006,212000,Bank Transfer,REF-000458
+TXN00459,9/25/2025,2025-09,Junior Secondary,Expense,Staff Salaries,5001,7812000,Cash,REF-000459
+TXN00460,9/19/2025,2025-09,Junior Secondary,Expense,Utilities,5002,648000,Bank Transfer,REF-000460
+TXN00461,9/25/2025,2025-09,Junior Secondary,Expense,Learning Materials,5003,961000,POS,REF-000461
+TXN00462,9/16/2025,2025-09,Junior Secondary,Expense,Transport Operations,5004,497000,Direct Debit,REF-000462
+TXN00463,9/9/2025,2025-09,Junior Secondary,Expense,Repairs & Maintenance,5005,310000,POS,REF-000463
+TXN00464,9/19/2025,2025-09,Junior Secondary,Expense,ICT Costs,5006,276000,Direct Debit,REF-000464
+TXN00465,9/21/2025,2025-09,Junior Secondary,Expense,Administrative Expenses,5007,431000,Direct Debit,REF-000465
+TXN00466,9/3/2025,2025-09,Junior Secondary,Expense,Marketing,5008,184000,Direct Debit,REF-000466
+TXN00467,9/12/2025,2025-09,Senior Secondary,Revenue,Tuition Fees,4001,16531000,Online Payment,REF-000467
+TXN00468,9/11/2025,2025-09,Senior Secondary,Revenue,Registration Fees,4002,846000,Cash,REF-000468
+TXN00469,9/22/2025,2025-09,Senior Secondary,Revenue,Examination Fees,4003,631000,Bank Transfer,REF-000469
+TXN00470,9/6/2025,2025-09,Senior Secondary,Revenue,Transport Fees,4004,968000,Cash,REF-000470
+TXN00471,9/14/2025,2025-09,Senior Secondary,Revenue,Other Income,4006,271000,Online Payment,REF-000471
+TXN00472,9/10/2025,2025-09,Senior Secondary,Expense,Staff Salaries,5001,6604000,Direct Debit,REF-000472
+TXN00473,9/25/2025,2025-09,Senior Secondary,Expense,Utilities,5002,614000,Bank Transfer,REF-000473
+TXN00474,9/15/2025,2025-09,Senior Secondary,Expense,Learning Materials,5003,1000000,Bank Transfer,REF-000474
+TXN00475,9/11/2025,2025-09,Senior Secondary,Expense,Transport Operations,5004,473000,Cash,REF-000475
+TXN00476,9/11/2025,2025-09,Senior Secondary,Expense,Repairs & Maintenance,5005,342000,Bank Transfer,REF-000476
+TXN00477,9/25/2025,2025-09,Senior Secondary,Expense,ICT Costs,5006,358000,Direct Debit,REF-000477
+TXN00478,9/17/2025,2025-09,Senior Secondary,Expense,Administrative Expenses,5007,416000,Bank Transfer,REF-000478
+TXN00479,9/22/2025,2025-09,Senior Secondary,Expense,Marketing,5008,232000,Direct Debit,REF-000479
+TXN00480,9/14/2025,2025-09,Administration,Expense,Staff Salaries,5001,4079000,Bank Transfer,REF-000480
+TXN00481,9/7/2025,2025-09,Administration,Expense,Utilities,5002,517000,Cash,REF-000481
+TXN00482,9/20/2025,2025-09,Administration,Expense,Learning Materials,5003,106000,Direct Debit,REF-000482
+TXN00483,9/21/2025,2025-09,Administration,Expense,Transport Operations,5004,113000,Direct Debit,REF-000483
+TXN00484,9/25/2025,2025-09,Administration,Expense,Repairs & Maintenance,5005,439000,Bank Transfer,REF-000484
+TXN00485,9/7/2025,2025-09,Administration,Expense,ICT Costs,5006,356000,Cash,REF-000485
+TXN00486,9/18/2025,2025-09,Administration,Expense,Administrative Expenses,5007,971000,POS,REF-000486
+TXN00487,9/10/2025,2025-09,Administration,Expense,Marketing,5008,359000,Direct Debit,REF-000487
+TXN00488,9/23/2025,2025-09,ICT & E-Learning,Revenue,Other Income,4006,411000,Online Payment,REF-000488
+TXN00489,9/4/2025,2025-09,ICT & E-Learning,Expense,Staff Salaries,5001,1287000,Bank Transfer,REF-000489
+TXN00490,9/21/2025,2025-09,ICT & E-Learning,Expense,Utilities,5002,234000,POS,REF-000490
+TXN00491,9/23/2025,2025-09,ICT & E-Learning,Expense,Learning Materials,5003,149000,POS,REF-000491
+TXN00492,9/10/2025,2025-09,ICT & E-Learning,Expense,Repairs & Maintenance,5005,161000,Bank Transfer,REF-000492
+TXN00493,9/18/2025,2025-09,ICT & E-Learning,Expense,ICT Costs,5006,871000,Direct Debit,REF-000493
+TXN00494,9/3/2025,2025-09,ICT & E-Learning,Expense,Administrative Expenses,5007,106000,POS,REF-000494
+TXN00495,9/4/2025,2025-09,ICT & E-Learning,Expense,Marketing,5008,161000,Direct Debit,REF-000495
+TXN00496,10/4/2025,2025-10,Primary School,Revenue,Tuition Fees,4001,19563000,POS,REF-000496
+TXN00497,10/16/2025,2025-10,Primary School,Revenue,Registration Fees,4002,872000,Cash,REF-000497
+TXN00498,10/17/2025,2025-10,Primary School,Revenue,Examination Fees,4003,559000,Cash,REF-000498
+TXN00499,10/14/2025,2025-10,Primary School,Revenue,Transport Fees,4004,1271000,Online Payment,REF-000499
+TXN00500,10/16/2025,2025-10,Primary School,Revenue,Other Income,4006,237000,POS,REF-000500
+TXN00501,10/15/2025,2025-10,Primary School,Expense,Staff Salaries,5001,8345000,POS,REF-000501
+TXN00502,10/13/2025,2025-10,Primary School,Expense,Utilities,5002,731000,POS,REF-000502
+TXN00503,10/20/2025,2025-10,Primary School,Expense,Learning Materials,5003,799000,POS,REF-000503
+TXN00504,10/3/2025,2025-10,Primary School,Expense,Transport Operations,5004,525000,Cash,REF-000504
+TXN00505,10/25/2025,2025-10,Primary School,Expense,Repairs & Maintenance,5005,294000,Direct Debit,REF-000505
+TXN00506,10/11/2025,2025-10,Primary School,Expense,ICT Costs,5006,248000,Cash,REF-000506
+TXN00507,10/1/2025,2025-10,Primary School,Expense,Administrative Expenses,5007,394000,Cash,REF-000507
+TXN00508,10/24/2025,2025-10,Primary School,Expense,Marketing,5008,175000,Cash,REF-000508
+TXN00509,10/19/2025,2025-10,Junior Secondary,Revenue,Tuition Fees,4001,14622000,Online Payment,REF-000509
+TXN00510,10/5/2025,2025-10,Junior Secondary,Revenue,Registration Fees,4002,686000,Online Payment,REF-000510
+TXN00511,10/18/2025,2025-10,Junior Secondary,Revenue,Examination Fees,4003,500000,Online Payment,REF-000511
+TXN00512,10/12/2025,2025-10,Junior Secondary,Revenue,Transport Fees,4004,973000,Cash,REF-000512
+TXN00513,10/18/2025,2025-10,Junior Secondary,Revenue,Other Income,4006,182000,Online Payment,REF-000513
+TXN00514,10/15/2025,2025-10,Junior Secondary,Expense,Staff Salaries,5001,6287000,Cash,REF-000514
+TXN00515,10/7/2025,2025-10,Junior Secondary,Expense,Utilities,5002,552000,POS,REF-000515
+TXN00516,10/19/2025,2025-10,Junior Secondary,Expense,Learning Materials,5003,742000,Direct Debit,REF-000516
+TXN00517,10/8/2025,2025-10,Junior Secondary,Expense,Transport Operations,5004,418000,Direct Debit,REF-000517
+TXN00518,10/2/2025,2025-10,Junior Secondary,Expense,Repairs & Maintenance,5005,250000,Cash,REF-000518
+TXN00519,10/24/2025,2025-10,Junior Secondary,Expense,ICT Costs,5006,225000,Direct Debit,REF-000519
+TXN00520,10/23/2025,2025-10,Junior Secondary,Expense,Administrative Expenses,5007,371000,Direct Debit,REF-000520
+TXN00521,10/13/2025,2025-10,Junior Secondary,Expense,Marketing,5008,139000,POS,REF-000521
+TXN00522,10/16/2025,2025-10,Senior Secondary,Revenue,Tuition Fees,4001,13538000,Bank Transfer,REF-000522
+TXN00523,10/5/2025,2025-10,Senior Secondary,Revenue,Registration Fees,4002,643000,Cash,REF-000523
+TXN00524,10/4/2025,2025-10,Senior Secondary,Revenue,Examination Fees,4003,551000,Online Payment,REF-000524
+TXN00525,10/4/2025,2025-10,Senior Secondary,Revenue,Transport Fees,4004,787000,Online Payment,REF-000525
+TXN00526,10/1/2025,2025-10,Senior Secondary,Revenue,Other Income,4006,204000,POS,REF-000526
+TXN00527,10/14/2025,2025-10,Senior Secondary,Expense,Staff Salaries,5001,5654000,POS,REF-000527
+TXN00528,10/3/2025,2025-10,Senior Secondary,Expense,Utilities,5002,551000,Direct Debit,REF-000528
+TXN00529,10/26/2025,2025-10,Senior Secondary,Expense,Learning Materials,5003,774000,Cash,REF-000529
+TXN00530,10/11/2025,2025-10,Senior Secondary,Expense,Transport Operations,5004,339000,Direct Debit,REF-000530
+TXN00531,10/21/2025,2025-10,Senior Secondary,Expense,Repairs & Maintenance,5005,295000,Bank Transfer,REF-000531
+TXN00532,10/11/2025,2025-10,Senior Secondary,Expense,ICT Costs,5006,259000,Direct Debit,REF-000532
+TXN00533,10/11/2025,2025-10,Senior Secondary,Expense,Administrative Expenses,5007,335000,Direct Debit,REF-000533
+TXN00534,10/18/2025,2025-10,Senior Secondary,Expense,Marketing,5008,152000,Bank Transfer,REF-000534
+TXN00535,10/20/2025,2025-10,Administration,Expense,Staff Salaries,5001,3043000,Bank Transfer,REF-000535
+TXN00536,10/8/2025,2025-10,Administration,Expense,Utilities,5002,429000,Cash,REF-000536
+TXN00537,10/8/2025,2025-10,Administration,Expense,Learning Materials,5003,87000,Bank Transfer,REF-000537
+TXN00538,10/14/2025,2025-10,Administration,Expense,Transport Operations,5004,100000,Bank Transfer,REF-000538
+TXN00539,10/25/2025,2025-10,Administration,Expense,Repairs & Maintenance,5005,376000,Bank Transfer,REF-000539
+TXN00540,10/15/2025,2025-10,Administration,Expense,ICT Costs,5006,296000,POS,REF-000540
+TXN00541,10/23/2025,2025-10,Administration,Expense,Administrative Expenses,5007,905000,Cash,REF-000541
+TXN00542,10/1/2025,2025-10,Administration,Expense,Marketing,5008,286000,Bank Transfer,REF-000542
+TXN00543,10/11/2025,2025-10,ICT & E-Learning,Revenue,Other Income,4006,370000,Bank Transfer,REF-000543
+TXN00544,10/10/2025,2025-10,ICT & E-Learning,Expense,Staff Salaries,5001,1044000,Cash,REF-000544
+TXN00545,10/12/2025,2025-10,ICT & E-Learning,Expense,Utilities,5002,158000,Direct Debit,REF-000545
+TXN00546,10/5/2025,2025-10,ICT & E-Learning,Expense,Learning Materials,5003,117000,POS,REF-000546
+TXN00547,10/17/2025,2025-10,ICT & E-Learning,Expense,Repairs & Maintenance,5005,126000,Direct Debit,REF-000547
+TXN00548,10/19/2025,2025-10,ICT & E-Learning,Expense,ICT Costs,5006,705000,POS,REF-000548
+TXN00549,10/6/2025,2025-10,ICT & E-Learning,Expense,Administrative Expenses,5007,93000,POS,REF-000549
+TXN00550,10/3/2025,2025-10,ICT & E-Learning,Expense,Marketing,5008,118000,Direct Debit,REF-000550
+TXN00551,11/20/2025,2025-11,Primary School,Revenue,Tuition Fees,4001,19146000,POS,REF-000551
+TXN00552,11/16/2025,2025-11,Primary School,Revenue,Registration Fees,4002,919000,POS,REF-000552
+TXN00553,11/8/2025,2025-11,Primary School,Revenue,Examination Fees,4003,603000,Online Payment,REF-000553
+TXN00554,11/21/2025,2025-11,Primary School,Revenue,Transport Fees,4004,1358000,Cash,REF-000554
+TXN00555,11/15/2025,2025-11,Primary School,Revenue,Other Income,4006,262000,Cash,REF-000555
+TXN00556,11/22/2025,2025-11,Primary School,Expense,Staff Salaries,5001,7776000,Bank Transfer,REF-000556
+TXN00557,11/26/2025,2025-11,Primary School,Expense,Utilities,5002,645000,Direct Debit,REF-000557
+TXN00558,11/10/2025,2025-11,Primary School,Expense,Learning Materials,5003,846000,POS,REF-000558
+TXN00559,11/3/2025,2025-11,Primary School,Expense,Transport Operations,5004,521000,Direct Debit,REF-000559
+TXN00560,11/12/2025,2025-11,Primary School,Expense,Repairs & Maintenance,5005,299000,Cash,REF-000560
+TXN00561,11/21/2025,2025-11,Primary School,Expense,ICT Costs,5006,259000,Direct Debit,REF-000561
+TXN00562,11/23/2025,2025-11,Primary School,Expense,Administrative Expenses,5007,455000,Cash,REF-000562
+TXN00563,11/15/2025,2025-11,Primary School,Expense,Marketing,5008,192000,Cash,REF-000563
+TXN00564,11/7/2025,2025-11,Junior Secondary,Revenue,Tuition Fees,4001,14364000,Online Payment,REF-000564
+TXN00565,11/16/2025,2025-11,Junior Secondary,Revenue,Registration Fees,4002,769000,Bank Transfer,REF-000565
+TXN00566,11/8/2025,2025-11,Junior Secondary,Revenue,Examination Fees,4003,483000,Online Payment,REF-000566
+TXN00567,11/19/2025,2025-11,Junior Secondary,Revenue,Transport Fees,4004,869000,Cash,REF-000567
+TXN00568,11/19/2025,2025-11,Junior Secondary,Revenue,Other Income,4006,175000,Cash,REF-000568
+TXN00569,11/23/2025,2025-11,Junior Secondary,Expense,Staff Salaries,5001,5948000,Cash,REF-000569
+TXN00570,11/1/2025,2025-11,Junior Secondary,Expense,Utilities,5002,560000,Direct Debit,REF-000570
+TXN00571,11/9/2025,2025-11,Junior Secondary,Expense,Learning Materials,5003,715000,Bank Transfer,REF-000571
+TXN00572,11/19/2025,2025-11,Junior Secondary,Expense,Transport Operations,5004,446000,Bank Transfer,REF-000572
+TXN00573,11/20/2025,2025-11,Junior Secondary,Expense,Repairs & Maintenance,5005,270000,Direct Debit,REF-000573
+TXN00574,11/10/2025,2025-11,Junior Secondary,Expense,ICT Costs,5006,222000,POS,REF-000574
+TXN00575,11/20/2025,2025-11,Junior Secondary,Expense,Administrative Expenses,5007,373000,Cash,REF-000575
+TXN00576,11/8/2025,2025-11,Junior Secondary,Expense,Marketing,5008,134000,POS,REF-000576
+TXN00577,11/20/2025,2025-11,Senior Secondary,Revenue,Tuition Fees,4001,13355000,Cash,REF-000577
+TXN00578,11/22/2025,2025-11,Senior Secondary,Revenue,Registration Fees,4002,698000,POS,REF-000578
+TXN00579,11/21/2025,2025-11,Senior Secondary,Revenue,Examination Fees,4003,492000,Bank Transfer,REF-000579
+TXN00580,11/21/2025,2025-11,Senior Secondary,Revenue,Transport Fees,4004,876000,Bank Transfer,REF-000580
+TXN00581,11/10/2025,2025-11,Senior Secondary,Revenue,Other Income,4006,231000,Online Payment,REF-000581
+TXN00582,11/2/2025,2025-11,Senior Secondary,Expense,Staff Salaries,5001,6080000,Cash,REF-000582
+TXN00583,11/24/2025,2025-11,Senior Secondary,Expense,Utilities,5002,570000,POS,REF-000583
+TXN00584,11/3/2025,2025-11,Senior Secondary,Expense,Learning Materials,5003,861000,Cash,REF-000584
+TXN00585,11/11/2025,2025-11,Senior Secondary,Expense,Transport Operations,5004,361000,Direct Debit,REF-000585
+TXN00586,11/6/2025,2025-11,Senior Secondary,Expense,Repairs & Maintenance,5005,289000,POS,REF-000586
+TXN00587,11/5/2025,2025-11,Senior Secondary,Expense,ICT Costs,5006,278000,Cash,REF-000587
+TXN00588,11/17/2025,2025-11,Senior Secondary,Expense,Administrative Expenses,5007,321000,Cash,REF-000588
+TXN00589,11/6/2025,2025-11,Senior Secondary,Expense,Marketing,5008,171000,Cash,REF-000589
+TXN00590,11/16/2025,2025-11,Administration,Expense,Staff Salaries,5001,3013000,Cash,REF-000590
+TXN00591,11/24/2025,2025-11,Administration,Expense,Utilities,5002,430000,Cash,REF-000591
+TXN00592,11/26/2025,2025-11,Administration,Expense,Learning Materials,5003,89000,Bank Transfer,REF-000592
+TXN00593,11/15/2025,2025-11,Administration,Expense,Transport Operations,5004,105000,Bank Transfer,REF-000593
+TXN00594,11/5/2025,2025-11,Administration,Expense,Repairs & Maintenance,5005,364000,POS,REF-000594
+TXN00595,11/22/2025,2025-11,Administration,Expense,ICT Costs,5006,323000,Direct Debit,REF-000595
+TXN00596,11/26/2025,2025-11,Administration,Expense,Administrative Expenses,5007,843000,Cash,REF-000596
+TXN00597,11/3/2025,2025-11,Administration,Expense,Marketing,5008,301000,Direct Debit,REF-000597
+TXN00598,11/1/2025,2025-11,ICT & E-Learning,Revenue,Other Income,4006,341000,Cash,REF-000598
+TXN00599,11/18/2025,2025-11,ICT & E-Learning,Expense,Staff Salaries,5001,945000,Bank Transfer,REF-000599
+TXN00600,11/15/2025,2025-11,ICT & E-Learning,Expense,Utilities,5002,187000,Cash,REF-000600
+TXN00601,11/22/2025,2025-11,ICT & E-Learning,Expense,Learning Materials,5003,127000,Cash,REF-000601
+TXN00602,11/19/2025,2025-11,ICT & E-Learning,Expense,Repairs & Maintenance,5005,116000,Direct Debit,REF-000602
+TXN00603,11/21/2025,2025-11,ICT & E-Learning,Expense,ICT Costs,5006,748000,Cash,REF-000603
+TXN00604,11/4/2025,2025-11,ICT & E-Learning,Expense,Administrative Expenses,5007,99000,POS,REF-000604
+TXN00605,11/16/2025,2025-11,ICT & E-Learning,Expense,Marketing,5008,125000,Bank Transfer,REF-000605
+TXN00606,12/20/2025,2025-12,Primary School,Revenue,Tuition Fees,4001,15180000,Cash,REF-000606
+TXN00607,12/20/2025,2025-12,Primary School,Revenue,Registration Fees,4002,641000,POS,REF-000607
+TXN00608,12/21/2025,2025-12,Primary School,Revenue,Examination Fees,4003,381000,Bank Transfer,REF-000608
+TXN00609,12/21/2025,2025-12,Primary School,Revenue,Transport Fees,4004,872000,Online Payment,REF-000609
+TXN00610,12/23/2025,2025-12,Primary School,Revenue,Other Income,4006,201000,Cash,REF-000610
+TXN00611,12/21/2025,2025-12,Primary School,Expense,Staff Salaries,5001,5946000,Direct Debit,REF-000611
+TXN00612,12/4/2025,2025-12,Primary School,Expense,Utilities,5002,477000,POS,REF-000612
+TXN00613,12/2/2025,2025-12,Primary School,Expense,Learning Materials,5003,635000,Bank Transfer,REF-000613
+TXN00614,12/10/2025,2025-12,Primary School,Expense,Transport Operations,5004,345000,Direct Debit,REF-000614
+TXN00615,12/4/2025,2025-12,Primary School,Expense,Repairs & Maintenance,5005,250000,Bank Transfer,REF-000615
+TXN00616,12/8/2025,2025-12,Primary School,Expense,ICT Costs,5006,185000,POS,REF-000616
+TXN00617,12/13/2025,2025-12,Primary School,Expense,Administrative Expenses,5007,296000,Direct Debit,REF-000617
+TXN00618,12/12/2025,2025-12,Primary School,Expense,Marketing,5008,138000,Direct Debit,REF-000618
+TXN00619,12/19/2025,2025-12,Junior Secondary,Revenue,Tuition Fees,4001,10841000,POS,REF-000619
+TXN00620,12/14/2025,2025-12,Junior Secondary,Revenue,Registration Fees,4002,527000,Bank Transfer,REF-000620
+TXN00621,12/16/2025,2025-12,Junior Secondary,Revenue,Examination Fees,4003,341000,Online Payment,REF-000621
+TXN00622,12/9/2025,2025-12,Junior Secondary,Revenue,Transport Fees,4004,725000,Bank Transfer,REF-000622
+TXN00623,12/23/2025,2025-12,Junior Secondary,Revenue,Other Income,4006,148000,Cash,REF-000623
+TXN00624,12/7/2025,2025-12,Junior Secondary,Expense,Staff Salaries,5001,5137000,Direct Debit,REF-000624
+TXN00625,12/15/2025,2025-12,Junior Secondary,Expense,Utilities,5002,448000,POS,REF-000625
+TXN00626,12/12/2025,2025-12,Junior Secondary,Expense,Learning Materials,5003,501000,Bank Transfer,REF-000626
+TXN00627,12/22/2025,2025-12,Junior Secondary,Expense,Transport Operations,5004,278000,Cash,REF-000627
+TXN00628,12/18/2025,2025-12,Junior Secondary,Expense,Repairs & Maintenance,5005,190000,Cash,REF-000628
+TXN00629,12/2/2025,2025-12,Junior Secondary,Expense,ICT Costs,5006,162000,Direct Debit,REF-000629
+TXN00630,12/9/2025,2025-12,Junior Secondary,Expense,Administrative Expenses,5007,273000,POS,REF-000630
+TXN00631,12/4/2025,2025-12,Junior Secondary,Expense,Marketing,5008,100000,Direct Debit,REF-000631
+TXN00632,12/3/2025,2025-12,Senior Secondary,Revenue,Tuition Fees,4001,10321000,POS,REF-000632
+TXN00633,12/21/2025,2025-12,Senior Secondary,Revenue,Registration Fees,4002,479000,Bank Transfer,REF-000633
+TXN00634,12/2/2025,2025-12,Senior Secondary,Revenue,Examination Fees,4003,378000,Cash,REF-000634
+TXN00635,12/8/2025,2025-12,Senior Secondary,Revenue,Transport Fees,4004,562000,POS,REF-000635
+TXN00636,12/26/2025,2025-12,Senior Secondary,Revenue,Other Income,4006,149000,POS,REF-000636
+TXN00637,12/3/2025,2025-12,Senior Secondary,Expense,Staff Salaries,5001,4692000,POS,REF-000637
+TXN00638,12/19/2025,2025-12,Senior Secondary,Expense,Utilities,5002,399000,POS,REF-000638
+TXN00639,12/8/2025,2025-12,Senior Secondary,Expense,Learning Materials,5003,513000,Cash,REF-000639
+TXN00640,12/25/2025,2025-12,Senior Secondary,Expense,Transport Operations,5004,239000,POS,REF-000640
+TXN00641,12/26/2025,2025-12,Senior Secondary,Expense,Repairs & Maintenance,5005,202000,Bank Transfer,REF-000641
+TXN00642,12/9/2025,2025-12,Senior Secondary,Expense,ICT Costs,5006,225000,POS,REF-000642
+TXN00643,12/5/2025,2025-12,Senior Secondary,Expense,Administrative Expenses,5007,239000,Cash,REF-000643
+TXN00644,12/26/2025,2025-12,Senior Secondary,Expense,Marketing,5008,108000,POS,REF-000644
+TXN00645,12/4/2025,2025-12,Administration,Expense,Staff Salaries,5001,2250000,Bank Transfer,REF-000645
+TXN00646,12/5/2025,2025-12,Administration,Expense,Utilities,5002,304000,Bank Transfer,REF-000646
+TXN00647,12/12/2025,2025-12,Administration,Expense,Learning Materials,5003,56000,POS,REF-000647
+TXN00648,12/19/2025,2025-12,Administration,Expense,Transport Operations,5004,73000,Cash,REF-000648
+TXN00649,12/1/2025,2025-12,Administration,Expense,Repairs & Maintenance,5005,254000,POS,REF-000649
+TXN00650,12/9/2025,2025-12,Administration,Expense,ICT Costs,5006,229000,Bank Transfer,REF-000650
+TXN00651,12/5/2025,2025-12,Administration,Expense,Administrative Expenses,5007,689000,Direct Debit,REF-000651
+TXN00652,12/17/2025,2025-12,Administration,Expense,Marketing,5008,234000,Bank Transfer,REF-000652
+TXN00653,12/24/2025,2025-12,ICT & E-Learning,Revenue,Other Income,4006,256000,Bank Transfer,REF-000653
+TXN00654,12/16/2025,2025-12,ICT & E-Learning,Expense,Staff Salaries,5001,657000,Direct Debit,REF-000654
+TXN00655,12/25/2025,2025-12,ICT & E-Learning,Expense,Utilities,5002,151000,Cash,REF-000655
+TXN00656,12/17/2025,2025-12,ICT & E-Learning,Expense,Learning Materials,5003,89000,Bank Transfer,REF-000656
+TXN00657,12/15/2025,2025-12,ICT & E-Learning,Expense,Repairs & Maintenance,5005,88000,POS,REF-000657
+TXN00658,12/20/2025,2025-12,ICT & E-Learning,Expense,ICT Costs,5006,514000,Bank Transfer,REF-000658
+TXN00659,12/24/2025,2025-12,ICT & E-Learning,Expense,Administrative Expenses,5007,67000,Cash,REF-000659
+TXN00660,12/15/2025,2025-12,ICT & E-Learning,Expense,Marketing,5008,88000,Bank Transfer,REF-000660

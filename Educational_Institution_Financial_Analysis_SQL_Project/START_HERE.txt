@@ -1,0 +1,10 @@
+SQL PROJECT – QUICK START
+
+1. Open SSMS 22 and connect to the SQL Server instance/database containing the three cleaned tables.
+2. Confirm the tables are visible in Object Explorer.
+3. Open the scripts in the SQL folder and execute them in numeric order.
+4. Check the results against the expected totals in README.md.
+5. Save result screenshots or export selected result grids to CSV for the Results folder.
+6. Before publishing, confirm no private or real institutional data is included.
+
+The scripts use dbo.table_name. If your tables are under another schema, replace dbo with that schema.

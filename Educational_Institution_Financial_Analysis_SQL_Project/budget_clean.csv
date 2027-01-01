@@ -1,0 +1,661 @@
+﻿financial_month,department,transaction_type,account_category,gl_account_code,budget_amount_ngn
+2025-01,Primary School,Revenue,Tuition Fees,4001,21830000.00
+2025-01,Primary School,Revenue,Registration Fees,4002,1062000.00
+2025-01,Primary School,Revenue,Examination Fees,4003,649000.00
+2025-01,Primary School,Revenue,Transport Fees,4004,1534000.00
+2025-01,Primary School,Revenue,Other Income,4006,295000.00
+2025-01,Primary School,Expense,Staff Salaries,5001,9204000.00
+2025-01,Primary School,Expense,Utilities,5002,767000.00
+2025-01,Primary School,Expense,Learning Materials,5003,1003000.00
+2025-01,Primary School,Expense,Transport Operations,5004,590000.00
+2025-01,Primary School,Expense,Repairs & Maintenance,5005,354000.00
+2025-01,Primary School,Expense,ICT Costs,5006,295000.00
+2025-01,Primary School,Expense,Administrative Expenses,5007,472000.00
+2025-01,Primary School,Expense,Marketing,5008,212000.00
+2025-01,Junior Secondary,Revenue,Tuition Fees,4001,16756000.00
+2025-01,Junior Secondary,Revenue,Registration Fees,4002,826000.00
+2025-01,Junior Secondary,Revenue,Examination Fees,4003,566000.00
+2025-01,Junior Secondary,Revenue,Transport Fees,4004,1121000.00
+2025-01,Junior Secondary,Revenue,Other Income,4006,212000.00
+2025-01,Junior Secondary,Expense,Staff Salaries,5001,7670000.00
+2025-01,Junior Secondary,Expense,Utilities,5002,661000.00
+2025-01,Junior Secondary,Expense,Learning Materials,5003,826000.00
+2025-01,Junior Secondary,Expense,Transport Operations,5004,472000.00
+2025-01,Junior Secondary,Expense,Repairs & Maintenance,5005,307000.00
+2025-01,Junior Secondary,Expense,ICT Costs,5006,260000.00
+2025-01,Junior Secondary,Expense,Administrative Expenses,5007,413000.00
+2025-01,Junior Secondary,Expense,Marketing,5008,177000.00
+2025-01,Senior Secondary,Revenue,Tuition Fees,4001,15104000.00
+2025-01,Senior Secondary,Revenue,Registration Fees,4002,767000.00
+2025-01,Senior Secondary,Revenue,Examination Fees,4003,614000.00
+2025-01,Senior Secondary,Revenue,Transport Fees,4004,944000.00
+2025-01,Senior Secondary,Revenue,Other Income,4006,260000.00
+2025-01,Senior Secondary,Expense,Staff Salaries,5001,7198000.00
+2025-01,Senior Secondary,Expense,Utilities,5002,637000.00
+2025-01,Senior Secondary,Expense,Learning Materials,5003,885000.00
+2025-01,Senior Secondary,Expense,Transport Operations,5004,413000.00
+2025-01,Senior Secondary,Expense,Repairs & Maintenance,5005,330000.00
+2025-01,Senior Secondary,Expense,ICT Costs,5006,330000.00
+2025-01,Senior Secondary,Expense,Administrative Expenses,5007,389000.00
+2025-01,Senior Secondary,Expense,Marketing,5008,189000.00
+2025-01,Administration,Expense,Staff Salaries,5001,3658000.00
+2025-01,Administration,Expense,Utilities,5002,496000.00
+2025-01,Administration,Expense,Learning Materials,5003,106000.00
+2025-01,Administration,Expense,Transport Operations,5004,118000.00
+2025-01,Administration,Expense,Repairs & Maintenance,5005,413000.00
+2025-01,Administration,Expense,ICT Costs,5006,354000.00
+2025-01,Administration,Expense,Administrative Expenses,5007,1003000.00
+2025-01,Administration,Expense,Marketing,5008,354000.00
+2025-01,ICT & E-Learning,Revenue,Other Income,4006,413000.00
+2025-01,ICT & E-Learning,Expense,Staff Salaries,5001,1121000.00
+2025-01,ICT & E-Learning,Expense,Utilities,5002,212000.00
+2025-01,ICT & E-Learning,Expense,Learning Materials,5003,142000.00
+2025-01,ICT & E-Learning,Expense,Repairs & Maintenance,5005,142000.00
+2025-01,ICT & E-Learning,Expense,ICT Costs,5006,826000.00
+2025-01,ICT & E-Learning,Expense,Administrative Expenses,5007,106000.00
+2025-01,ICT & E-Learning,Expense,Marketing,5008,142000.00
+2025-02,Primary School,Revenue,Tuition Fees,4001,18500000.00
+2025-02,Primary School,Revenue,Registration Fees,4002,900000.00
+2025-02,Primary School,Revenue,Examination Fees,4003,550000.00
+2025-02,Primary School,Revenue,Transport Fees,4004,1300000.00
+2025-02,Primary School,Revenue,Other Income,4006,250000.00
+2025-02,Primary School,Expense,Staff Salaries,5001,7800000.00
+2025-02,Primary School,Expense,Utilities,5002,650000.00
+2025-02,Primary School,Expense,Learning Materials,5003,850000.00
+2025-02,Primary School,Expense,Transport Operations,5004,500000.00
+2025-02,Primary School,Expense,Repairs & Maintenance,5005,300000.00
+2025-02,Primary School,Expense,ICT Costs,5006,250000.00
+2025-02,Primary School,Expense,Administrative Expenses,5007,400000.00
+2025-02,Primary School,Expense,Marketing,5008,180000.00
+2025-02,Junior Secondary,Revenue,Tuition Fees,4001,14200000.00
+2025-02,Junior Secondary,Revenue,Registration Fees,4002,700000.00
+2025-02,Junior Secondary,Revenue,Examination Fees,4003,480000.00
+2025-02,Junior Secondary,Revenue,Transport Fees,4004,950000.00
+2025-02,Junior Secondary,Revenue,Other Income,4006,180000.00
+2025-02,Junior Secondary,Expense,Staff Salaries,5001,6500000.00
+2025-02,Junior Secondary,Expense,Utilities,5002,560000.00
+2025-02,Junior Secondary,Expense,Learning Materials,5003,700000.00
+2025-02,Junior Secondary,Expense,Transport Operations,5004,400000.00
+2025-02,Junior Secondary,Expense,Repairs & Maintenance,5005,260000.00
+2025-02,Junior Secondary,Expense,ICT Costs,5006,220000.00
+2025-02,Junior Secondary,Expense,Administrative Expenses,5007,350000.00
+2025-02,Junior Secondary,Expense,Marketing,5008,150000.00
+2025-02,Senior Secondary,Revenue,Tuition Fees,4001,12800000.00
+2025-02,Senior Secondary,Revenue,Registration Fees,4002,650000.00
+2025-02,Senior Secondary,Revenue,Examination Fees,4003,520000.00
+2025-02,Senior Secondary,Revenue,Transport Fees,4004,800000.00
+2025-02,Senior Secondary,Revenue,Other Income,4006,220000.00
+2025-02,Senior Secondary,Expense,Staff Salaries,5001,6100000.00
+2025-02,Senior Secondary,Expense,Utilities,5002,540000.00
+2025-02,Senior Secondary,Expense,Learning Materials,5003,750000.00
+2025-02,Senior Secondary,Expense,Transport Operations,5004,350000.00
+2025-02,Senior Secondary,Expense,Repairs & Maintenance,5005,280000.00
+2025-02,Senior Secondary,Expense,ICT Costs,5006,280000.00
+2025-02,Senior Secondary,Expense,Administrative Expenses,5007,330000.00
+2025-02,Senior Secondary,Expense,Marketing,5008,160000.00
+2025-02,Administration,Expense,Staff Salaries,5001,3100000.00
+2025-02,Administration,Expense,Utilities,5002,420000.00
+2025-02,Administration,Expense,Learning Materials,5003,90000.00
+2025-02,Administration,Expense,Transport Operations,5004,100000.00
+2025-02,Administration,Expense,Repairs & Maintenance,5005,350000.00
+2025-02,Administration,Expense,ICT Costs,5006,300000.00
+2025-02,Administration,Expense,Administrative Expenses,5007,850000.00
+2025-02,Administration,Expense,Marketing,5008,300000.00
+2025-02,ICT & E-Learning,Revenue,Other Income,4006,350000.00
+2025-02,ICT & E-Learning,Expense,Staff Salaries,5001,950000.00
+2025-02,ICT & E-Learning,Expense,Utilities,5002,180000.00
+2025-02,ICT & E-Learning,Expense,Learning Materials,5003,120000.00
+2025-02,ICT & E-Learning,Expense,Repairs & Maintenance,5005,120000.00
+2025-02,ICT & E-Learning,Expense,ICT Costs,5006,700000.00
+2025-02,ICT & E-Learning,Expense,Administrative Expenses,5007,90000.00
+2025-02,ICT & E-Learning,Expense,Marketing,5008,120000.00
+2025-03,Primary School,Revenue,Tuition Fees,4001,18500000.00
+2025-03,Primary School,Revenue,Registration Fees,4002,900000.00
+2025-03,Primary School,Revenue,Examination Fees,4003,550000.00
+2025-03,Primary School,Revenue,Transport Fees,4004,1300000.00
+2025-03,Primary School,Revenue,Other Income,4006,250000.00
+2025-03,Primary School,Expense,Staff Salaries,5001,7800000.00
+2025-03,Primary School,Expense,Utilities,5002,650000.00
+2025-03,Primary School,Expense,Learning Materials,5003,850000.00
+2025-03,Primary School,Expense,Transport Operations,5004,500000.00
+2025-03,Primary School,Expense,Repairs & Maintenance,5005,300000.00
+2025-03,Primary School,Expense,ICT Costs,5006,250000.00
+2025-03,Primary School,Expense,Administrative Expenses,5007,400000.00
+2025-03,Primary School,Expense,Marketing,5008,180000.00
+2025-03,Junior Secondary,Revenue,Tuition Fees,4001,14200000.00
+2025-03,Junior Secondary,Revenue,Registration Fees,4002,700000.00
+2025-03,Junior Secondary,Revenue,Examination Fees,4003,480000.00
+2025-03,Junior Secondary,Revenue,Transport Fees,4004,950000.00
+2025-03,Junior Secondary,Revenue,Other Income,4006,180000.00
+2025-03,Junior Secondary,Expense,Staff Salaries,5001,6500000.00
+2025-03,Junior Secondary,Expense,Utilities,5002,560000.00
+2025-03,Junior Secondary,Expense,Learning Materials,5003,700000.00
+2025-03,Junior Secondary,Expense,Transport Operations,5004,400000.00
+2025-03,Junior Secondary,Expense,Repairs & Maintenance,5005,260000.00
+2025-03,Junior Secondary,Expense,ICT Costs,5006,220000.00
+2025-03,Junior Secondary,Expense,Administrative Expenses,5007,350000.00
+2025-03,Junior Secondary,Expense,Marketing,5008,150000.00
+2025-03,Senior Secondary,Revenue,Tuition Fees,4001,12800000.00
+2025-03,Senior Secondary,Revenue,Registration Fees,4002,650000.00
+2025-03,Senior Secondary,Revenue,Examination Fees,4003,520000.00
+2025-03,Senior Secondary,Revenue,Transport Fees,4004,800000.00
+2025-03,Senior Secondary,Revenue,Other Income,4006,220000.00
+2025-03,Senior Secondary,Expense,Staff Salaries,5001,6100000.00
+2025-03,Senior Secondary,Expense,Utilities,5002,540000.00
+2025-03,Senior Secondary,Expense,Learning Materials,5003,750000.00
+2025-03,Senior Secondary,Expense,Transport Operations,5004,350000.00
+2025-03,Senior Secondary,Expense,Repairs & Maintenance,5005,280000.00
+2025-03,Senior Secondary,Expense,ICT Costs,5006,280000.00
+2025-03,Senior Secondary,Expense,Administrative Expenses,5007,330000.00
+2025-03,Senior Secondary,Expense,Marketing,5008,160000.00
+2025-03,Administration,Expense,Staff Salaries,5001,3100000.00
+2025-03,Administration,Expense,Utilities,5002,420000.00
+2025-03,Administration,Expense,Learning Materials,5003,90000.00
+2025-03,Administration,Expense,Transport Operations,5004,100000.00
+2025-03,Administration,Expense,Repairs & Maintenance,5005,350000.00
+2025-03,Administration,Expense,ICT Costs,5006,300000.00
+2025-03,Administration,Expense,Administrative Expenses,5007,850000.00
+2025-03,Administration,Expense,Marketing,5008,300000.00
+2025-03,ICT & E-Learning,Revenue,Other Income,4006,350000.00
+2025-03,ICT & E-Learning,Expense,Staff Salaries,5001,950000.00
+2025-03,ICT & E-Learning,Expense,Utilities,5002,180000.00
+2025-03,ICT & E-Learning,Expense,Learning Materials,5003,120000.00
+2025-03,ICT & E-Learning,Expense,Repairs & Maintenance,5005,120000.00
+2025-03,ICT & E-Learning,Expense,ICT Costs,5006,700000.00
+2025-03,ICT & E-Learning,Expense,Administrative Expenses,5007,90000.00
+2025-03,ICT & E-Learning,Expense,Marketing,5008,120000.00
+2025-04,Primary School,Revenue,Tuition Fees,4001,14430000.00
+2025-04,Primary School,Revenue,Registration Fees,4002,702000.00
+2025-04,Primary School,Revenue,Examination Fees,4003,429000.00
+2025-04,Primary School,Revenue,Transport Fees,4004,1014000.00
+2025-04,Primary School,Revenue,Other Income,4006,195000.00
+2025-04,Primary School,Expense,Staff Salaries,5001,6084000.00
+2025-04,Primary School,Expense,Utilities,5002,507000.00
+2025-04,Primary School,Expense,Learning Materials,5003,663000.00
+2025-04,Primary School,Expense,Transport Operations,5004,390000.00
+2025-04,Primary School,Expense,Repairs & Maintenance,5005,234000.00
+2025-04,Primary School,Expense,ICT Costs,5006,195000.00
+2025-04,Primary School,Expense,Administrative Expenses,5007,312000.00
+2025-04,Primary School,Expense,Marketing,5008,140000.00
+2025-04,Junior Secondary,Revenue,Tuition Fees,4001,11076000.00
+2025-04,Junior Secondary,Revenue,Registration Fees,4002,546000.00
+2025-04,Junior Secondary,Revenue,Examination Fees,4003,374000.00
+2025-04,Junior Secondary,Revenue,Transport Fees,4004,741000.00
+2025-04,Junior Secondary,Revenue,Other Income,4006,140000.00
+2025-04,Junior Secondary,Expense,Staff Salaries,5001,5070000.00
+2025-04,Junior Secondary,Expense,Utilities,5002,437000.00
+2025-04,Junior Secondary,Expense,Learning Materials,5003,546000.00
+2025-04,Junior Secondary,Expense,Transport Operations,5004,312000.00
+2025-04,Junior Secondary,Expense,Repairs & Maintenance,5005,203000.00
+2025-04,Junior Secondary,Expense,ICT Costs,5006,172000.00
+2025-04,Junior Secondary,Expense,Administrative Expenses,5007,273000.00
+2025-04,Junior Secondary,Expense,Marketing,5008,117000.00
+2025-04,Senior Secondary,Revenue,Tuition Fees,4001,9984000.00
+2025-04,Senior Secondary,Revenue,Registration Fees,4002,507000.00
+2025-04,Senior Secondary,Revenue,Examination Fees,4003,406000.00
+2025-04,Senior Secondary,Revenue,Transport Fees,4004,624000.00
+2025-04,Senior Secondary,Revenue,Other Income,4006,172000.00
+2025-04,Senior Secondary,Expense,Staff Salaries,5001,4758000.00
+2025-04,Senior Secondary,Expense,Utilities,5002,421000.00
+2025-04,Senior Secondary,Expense,Learning Materials,5003,585000.00
+2025-04,Senior Secondary,Expense,Transport Operations,5004,273000.00
+2025-04,Senior Secondary,Expense,Repairs & Maintenance,5005,218000.00
+2025-04,Senior Secondary,Expense,ICT Costs,5006,218000.00
+2025-04,Senior Secondary,Expense,Administrative Expenses,5007,257000.00
+2025-04,Senior Secondary,Expense,Marketing,5008,125000.00
+2025-04,Administration,Expense,Staff Salaries,5001,2418000.00
+2025-04,Administration,Expense,Utilities,5002,328000.00
+2025-04,Administration,Expense,Learning Materials,5003,70000.00
+2025-04,Administration,Expense,Transport Operations,5004,78000.00
+2025-04,Administration,Expense,Repairs & Maintenance,5005,273000.00
+2025-04,Administration,Expense,ICT Costs,5006,234000.00
+2025-04,Administration,Expense,Administrative Expenses,5007,663000.00
+2025-04,Administration,Expense,Marketing,5008,234000.00
+2025-04,ICT & E-Learning,Revenue,Other Income,4006,273000.00
+2025-04,ICT & E-Learning,Expense,Staff Salaries,5001,741000.00
+2025-04,ICT & E-Learning,Expense,Utilities,5002,140000.00
+2025-04,ICT & E-Learning,Expense,Learning Materials,5003,94000.00
+2025-04,ICT & E-Learning,Expense,Repairs & Maintenance,5005,94000.00
+2025-04,ICT & E-Learning,Expense,ICT Costs,5006,546000.00
+2025-04,ICT & E-Learning,Expense,Administrative Expenses,5007,70000.00
+2025-04,ICT & E-Learning,Expense,Marketing,5008,94000.00
+2025-05,Primary School,Revenue,Tuition Fees,4001,18500000.00
+2025-05,Primary School,Revenue,Registration Fees,4002,900000.00
+2025-05,Primary School,Revenue,Examination Fees,4003,550000.00
+2025-05,Primary School,Revenue,Transport Fees,4004,1300000.00
+2025-05,Primary School,Revenue,Other Income,4006,250000.00
+2025-05,Primary School,Expense,Staff Salaries,5001,7800000.00
+2025-05,Primary School,Expense,Utilities,5002,650000.00
+2025-05,Primary School,Expense,Learning Materials,5003,850000.00
+2025-05,Primary School,Expense,Transport Operations,5004,500000.00
+2025-05,Primary School,Expense,Repairs & Maintenance,5005,300000.00
+2025-05,Primary School,Expense,ICT Costs,5006,250000.00
+2025-05,Primary School,Expense,Administrative Expenses,5007,400000.00
+2025-05,Primary School,Expense,Marketing,5008,180000.00
+2025-05,Junior Secondary,Revenue,Tuition Fees,4001,14200000.00
+2025-05,Junior Secondary,Revenue,Registration Fees,4002,700000.00
+2025-05,Junior Secondary,Revenue,Examination Fees,4003,480000.00
+2025-05,Junior Secondary,Revenue,Transport Fees,4004,950000.00
+2025-05,Junior Secondary,Revenue,Other Income,4006,180000.00
+2025-05,Junior Secondary,Expense,Staff Salaries,5001,6500000.00
+2025-05,Junior Secondary,Expense,Utilities,5002,560000.00
+2025-05,Junior Secondary,Expense,Learning Materials,5003,700000.00
+2025-05,Junior Secondary,Expense,Transport Operations,5004,400000.00
+2025-05,Junior Secondary,Expense,Repairs & Maintenance,5005,260000.00
+2025-05,Junior Secondary,Expense,ICT Costs,5006,220000.00
+2025-05,Junior Secondary,Expense,Administrative Expenses,5007,350000.00
+2025-05,Junior Secondary,Expense,Marketing,5008,150000.00
+2025-05,Senior Secondary,Revenue,Tuition Fees,4001,12800000.00
+2025-05,Senior Secondary,Revenue,Registration Fees,4002,650000.00
+2025-05,Senior Secondary,Revenue,Examination Fees,4003,520000.00
+2025-05,Senior Secondary,Revenue,Transport Fees,4004,800000.00
+2025-05,Senior Secondary,Revenue,Other Income,4006,220000.00
+2025-05,Senior Secondary,Expense,Staff Salaries,5001,6100000.00
+2025-05,Senior Secondary,Expense,Utilities,5002,540000.00
+2025-05,Senior Secondary,Expense,Learning Materials,5003,750000.00
+2025-05,Senior Secondary,Expense,Transport Operations,5004,350000.00
+2025-05,Senior Secondary,Expense,Repairs & Maintenance,5005,280000.00
+2025-05,Senior Secondary,Expense,ICT Costs,5006,280000.00
+2025-05,Senior Secondary,Expense,Administrative Expenses,5007,330000.00
+2025-05,Senior Secondary,Expense,Marketing,5008,160000.00
+2025-05,Administration,Expense,Staff Salaries,5001,3100000.00
+2025-05,Administration,Expense,Utilities,5002,420000.00
+2025-05,Administration,Expense,Learning Materials,5003,90000.00
+2025-05,Administration,Expense,Transport Operations,5004,100000.00
+2025-05,Administration,Expense,Repairs & Maintenance,5005,350000.00
+2025-05,Administration,Expense,ICT Costs,5006,300000.00
+2025-05,Administration,Expense,Administrative Expenses,5007,850000.00
+2025-05,Administration,Expense,Marketing,5008,300000.00
+2025-05,ICT & E-Learning,Revenue,Other Income,4006,350000.00
+2025-05,ICT & E-Learning,Expense,Staff Salaries,5001,950000.00
+2025-05,ICT & E-Learning,Expense,Utilities,5002,180000.00
+2025-05,ICT & E-Learning,Expense,Learning Materials,5003,120000.00
+2025-05,ICT & E-Learning,Expense,Repairs & Maintenance,5005,120000.00
+2025-05,ICT & E-Learning,Expense,ICT Costs,5006,700000.00
+2025-05,ICT & E-Learning,Expense,Administrative Expenses,5007,90000.00
+2025-05,ICT & E-Learning,Expense,Marketing,5008,120000.00
+2025-06,Primary School,Revenue,Tuition Fees,4001,18500000.00
+2025-06,Primary School,Revenue,Registration Fees,4002,900000.00
+2025-06,Primary School,Revenue,Examination Fees,4003,550000.00
+2025-06,Primary School,Revenue,Transport Fees,4004,1300000.00
+2025-06,Primary School,Revenue,Other Income,4006,250000.00
+2025-06,Primary School,Expense,Staff Salaries,5001,7800000.00
+2025-06,Primary School,Expense,Utilities,5002,650000.00
+2025-06,Primary School,Expense,Learning Materials,5003,850000.00
+2025-06,Primary School,Expense,Transport Operations,5004,500000.00
+2025-06,Primary School,Expense,Repairs & Maintenance,5005,300000.00
+2025-06,Primary School,Expense,ICT Costs,5006,250000.00
+2025-06,Primary School,Expense,Administrative Expenses,5007,400000.00
+2025-06,Primary School,Expense,Marketing,5008,180000.00
+2025-06,Junior Secondary,Revenue,Tuition Fees,4001,14200000.00
+2025-06,Junior Secondary,Revenue,Registration Fees,4002,700000.00
+2025-06,Junior Secondary,Revenue,Examination Fees,4003,480000.00
+2025-06,Junior Secondary,Revenue,Transport Fees,4004,950000.00
+2025-06,Junior Secondary,Revenue,Other Income,4006,180000.00
+2025-06,Junior Secondary,Expense,Staff Salaries,5001,6500000.00
+2025-06,Junior Secondary,Expense,Utilities,5002,560000.00
+2025-06,Junior Secondary,Expense,Learning Materials,5003,700000.00
+2025-06,Junior Secondary,Expense,Transport Operations,5004,400000.00
+2025-06,Junior Secondary,Expense,Repairs & Maintenance,5005,260000.00
+2025-06,Junior Secondary,Expense,ICT Costs,5006,220000.00
+2025-06,Junior Secondary,Expense,Administrative Expenses,5007,350000.00
+2025-06,Junior Secondary,Expense,Marketing,5008,150000.00
+2025-06,Senior Secondary,Revenue,Tuition Fees,4001,12800000.00
+2025-06,Senior Secondary,Revenue,Registration Fees,4002,650000.00
+2025-06,Senior Secondary,Revenue,Examination Fees,4003,520000.00
+2025-06,Senior Secondary,Revenue,Transport Fees,4004,800000.00
+2025-06,Senior Secondary,Revenue,Other Income,4006,220000.00
+2025-06,Senior Secondary,Expense,Staff Salaries,5001,6100000.00
+2025-06,Senior Secondary,Expense,Utilities,5002,540000.00
+2025-06,Senior Secondary,Expense,Learning Materials,5003,750000.00
+2025-06,Senior Secondary,Expense,Transport Operations,5004,350000.00
+2025-06,Senior Secondary,Expense,Repairs & Maintenance,5005,280000.00
+2025-06,Senior Secondary,Expense,ICT Costs,5006,280000.00
+2025-06,Senior Secondary,Expense,Administrative Expenses,5007,330000.00
+2025-06,Senior Secondary,Expense,Marketing,5008,160000.00
+2025-06,Administration,Expense,Staff Salaries,5001,3100000.00
+2025-06,Administration,Expense,Utilities,5002,420000.00
+2025-06,Administration,Expense,Learning Materials,5003,90000.00
+2025-06,Administration,Expense,Transport Operations,5004,100000.00
+2025-06,Administration,Expense,Repairs & Maintenance,5005,350000.00
+2025-06,Administration,Expense,ICT Costs,5006,300000.00
+2025-06,Administration,Expense,Administrative Expenses,5007,850000.00
+2025-06,Administration,Expense,Marketing,5008,300000.00
+2025-06,ICT & E-Learning,Revenue,Other Income,4006,350000.00
+2025-06,ICT & E-Learning,Expense,Staff Salaries,5001,950000.00
+2025-06,ICT & E-Learning,Expense,Utilities,5002,180000.00
+2025-06,ICT & E-Learning,Expense,Learning Materials,5003,120000.00
+2025-06,ICT & E-Learning,Expense,Repairs & Maintenance,5005,120000.00
+2025-06,ICT & E-Learning,Expense,ICT Costs,5006,700000.00
+2025-06,ICT & E-Learning,Expense,Administrative Expenses,5007,90000.00
+2025-06,ICT & E-Learning,Expense,Marketing,5008,120000.00
+2025-07,Primary School,Revenue,Tuition Fees,4001,18500000.00
+2025-07,Primary School,Revenue,Registration Fees,4002,900000.00
+2025-07,Primary School,Revenue,Examination Fees,4003,550000.00
+2025-07,Primary School,Revenue,Transport Fees,4004,1300000.00
+2025-07,Primary School,Revenue,Other Income,4006,250000.00
+2025-07,Primary School,Expense,Staff Salaries,5001,7800000.00
+2025-07,Primary School,Expense,Utilities,5002,650000.00
+2025-07,Primary School,Expense,Learning Materials,5003,850000.00
+2025-07,Primary School,Expense,Transport Operations,5004,500000.00
+2025-07,Primary School,Expense,Repairs & Maintenance,5005,300000.00
+2025-07,Primary School,Expense,ICT Costs,5006,250000.00
+2025-07,Primary School,Expense,Administrative Expenses,5007,400000.00
+2025-07,Primary School,Expense,Marketing,5008,180000.00
+2025-07,Junior Secondary,Revenue,Tuition Fees,4001,14200000.00
+2025-07,Junior Secondary,Revenue,Registration Fees,4002,700000.00
+2025-07,Junior Secondary,Revenue,Examination Fees,4003,480000.00
+2025-07,Junior Secondary,Revenue,Transport Fees,4004,950000.00
+2025-07,Junior Secondary,Revenue,Other Income,4006,180000.00
+2025-07,Junior Secondary,Expense,Staff Salaries,5001,6500000.00
+2025-07,Junior Secondary,Expense,Utilities,5002,560000.00
+2025-07,Junior Secondary,Expense,Learning Materials,5003,700000.00
+2025-07,Junior Secondary,Expense,Transport Operations,5004,400000.00
+2025-07,Junior Secondary,Expense,Repairs & Maintenance,5005,260000.00
+2025-07,Junior Secondary,Expense,ICT Costs,5006,220000.00
+2025-07,Junior Secondary,Expense,Administrative Expenses,5007,350000.00
+2025-07,Junior Secondary,Expense,Marketing,5008,150000.00
+2025-07,Senior Secondary,Revenue,Tuition Fees,4001,12800000.00
+2025-07,Senior Secondary,Revenue,Registration Fees,4002,650000.00
+2025-07,Senior Secondary,Revenue,Examination Fees,4003,520000.00
+2025-07,Senior Secondary,Revenue,Transport Fees,4004,800000.00
+2025-07,Senior Secondary,Revenue,Other Income,4006,220000.00
+2025-07,Senior Secondary,Expense,Staff Salaries,5001,6100000.00
+2025-07,Senior Secondary,Expense,Utilities,5002,540000.00
+2025-07,Senior Secondary,Expense,Learning Materials,5003,750000.00
+2025-07,Senior Secondary,Expense,Transport Operations,5004,350000.00
+2025-07,Senior Secondary,Expense,Repairs & Maintenance,5005,280000.00
+2025-07,Senior Secondary,Expense,ICT Costs,5006,280000.00
+2025-07,Senior Secondary,Expense,Administrative Expenses,5007,330000.00
+2025-07,Senior Secondary,Expense,Marketing,5008,160000.00
+2025-07,Administration,Expense,Staff Salaries,5001,3100000.00
+2025-07,Administration,Expense,Utilities,5002,420000.00
+2025-07,Administration,Expense,Learning Materials,5003,90000.00
+2025-07,Administration,Expense,Transport Operations,5004,100000.00
+2025-07,Administration,Expense,Repairs & Maintenance,5005,350000.00
+2025-07,Administration,Expense,ICT Costs,5006,300000.00
+2025-07,Administration,Expense,Administrative Expenses,5007,850000.00
+2025-07,Administration,Expense,Marketing,5008,300000.00
+2025-07,ICT & E-Learning,Revenue,Other Income,4006,350000.00
+2025-07,ICT & E-Learning,Expense,Staff Salaries,5001,950000.00
+2025-07,ICT & E-Learning,Expense,Utilities,5002,180000.00
+2025-07,ICT & E-Learning,Expense,Learning Materials,5003,120000.00
+2025-07,ICT & E-Learning,Expense,Repairs & Maintenance,5005,120000.00
+2025-07,ICT & E-Learning,Expense,ICT Costs,5006,700000.00
+2025-07,ICT & E-Learning,Expense,Administrative Expenses,5007,90000.00
+2025-07,ICT & E-Learning,Expense,Marketing,5008,120000.00
+2025-08,Primary School,Revenue,Tuition Fees,4001,14430000.00
+2025-08,Primary School,Revenue,Registration Fees,4002,702000.00
+2025-08,Primary School,Revenue,Examination Fees,4003,429000.00
+2025-08,Primary School,Revenue,Transport Fees,4004,1014000.00
+2025-08,Primary School,Revenue,Other Income,4006,195000.00
+2025-08,Primary School,Expense,Staff Salaries,5001,6084000.00
+2025-08,Primary School,Expense,Utilities,5002,507000.00
+2025-08,Primary School,Expense,Learning Materials,5003,663000.00
+2025-08,Primary School,Expense,Transport Operations,5004,390000.00
+2025-08,Primary School,Expense,Repairs & Maintenance,5005,234000.00
+2025-08,Primary School,Expense,ICT Costs,5006,195000.00
+2025-08,Primary School,Expense,Administrative Expenses,5007,312000.00
+2025-08,Primary School,Expense,Marketing,5008,140000.00
+2025-08,Junior Secondary,Revenue,Tuition Fees,4001,11076000.00
+2025-08,Junior Secondary,Revenue,Registration Fees,4002,546000.00
+2025-08,Junior Secondary,Revenue,Examination Fees,4003,374000.00
+2025-08,Junior Secondary,Revenue,Transport Fees,4004,741000.00
+2025-08,Junior Secondary,Revenue,Other Income,4006,140000.00
+2025-08,Junior Secondary,Expense,Staff Salaries,5001,5070000.00
+2025-08,Junior Secondary,Expense,Utilities,5002,437000.00
+2025-08,Junior Secondary,Expense,Learning Materials,5003,546000.00
+2025-08,Junior Secondary,Expense,Transport Operations,5004,312000.00
+2025-08,Junior Secondary,Expense,Repairs & Maintenance,5005,203000.00
+2025-08,Junior Secondary,Expense,ICT Costs,5006,172000.00
+2025-08,Junior Secondary,Expense,Administrative Expenses,5007,273000.00
+2025-08,Junior Secondary,Expense,Marketing,5008,117000.00
+2025-08,Senior Secondary,Revenue,Tuition Fees,4001,9984000.00
+2025-08,Senior Secondary,Revenue,Registration Fees,4002,507000.00
+2025-08,Senior Secondary,Revenue,Examination Fees,4003,406000.00
+2025-08,Senior Secondary,Revenue,Transport Fees,4004,624000.00
+2025-08,Senior Secondary,Revenue,Other Income,4006,172000.00
+2025-08,Senior Secondary,Expense,Staff Salaries,5001,4758000.00
+2025-08,Senior Secondary,Expense,Utilities,5002,421000.00
+2025-08,Senior Secondary,Expense,Learning Materials,5003,585000.00
+2025-08,Senior Secondary,Expense,Transport Operations,5004,273000.00
+2025-08,Senior Secondary,Expense,Repairs & Maintenance,5005,218000.00
+2025-08,Senior Secondary,Expense,ICT Costs,5006,218000.00
+2025-08,Senior Secondary,Expense,Administrative Expenses,5007,257000.00
+2025-08,Senior Secondary,Expense,Marketing,5008,125000.00
+2025-08,Administration,Expense,Staff Salaries,5001,2418000.00
+2025-08,Administration,Expense,Utilities,5002,328000.00
+2025-08,Administration,Expense,Learning Materials,5003,70000.00
+2025-08,Administration,Expense,Transport Operations,5004,78000.00
+2025-08,Administration,Expense,Repairs & Maintenance,5005,273000.00
+2025-08,Administration,Expense,ICT Costs,5006,234000.00
+2025-08,Administration,Expense,Administrative Expenses,5007,663000.00
+2025-08,Administration,Expense,Marketing,5008,234000.00
+2025-08,ICT & E-Learning,Revenue,Other Income,4006,273000.00
+2025-08,ICT & E-Learning,Expense,Staff Salaries,5001,741000.00
+2025-08,ICT & E-Learning,Expense,Utilities,5002,140000.00
+2025-08,ICT & E-Learning,Expense,Learning Materials,5003,94000.00
+2025-08,ICT & E-Learning,Expense,Repairs & Maintenance,5005,94000.00
+2025-08,ICT & E-Learning,Expense,ICT Costs,5006,546000.00
+2025-08,ICT & E-Learning,Expense,Administrative Expenses,5007,70000.00
+2025-08,ICT & E-Learning,Expense,Marketing,5008,94000.00
+2025-09,Primary School,Revenue,Tuition Fees,4001,21830000.00
+2025-09,Primary School,Revenue,Registration Fees,4002,1062000.00
+2025-09,Primary School,Revenue,Examination Fees,4003,649000.00
+2025-09,Primary School,Revenue,Transport Fees,4004,1534000.00
+2025-09,Primary School,Revenue,Other Income,4006,295000.00
+2025-09,Primary School,Expense,Staff Salaries,5001,9204000.00
+2025-09,Primary School,Expense,Utilities,5002,767000.00
+2025-09,Primary School,Expense,Learning Materials,5003,1003000.00
+2025-09,Primary School,Expense,Transport Operations,5004,590000.00
+2025-09,Primary School,Expense,Repairs & Maintenance,5005,354000.00
+2025-09,Primary School,Expense,ICT Costs,5006,295000.00
+2025-09,Primary School,Expense,Administrative Expenses,5007,472000.00
+2025-09,Primary School,Expense,Marketing,5008,212000.00
+2025-09,Junior Secondary,Revenue,Tuition Fees,4001,16756000.00
+2025-09,Junior Secondary,Revenue,Registration Fees,4002,826000.00
+2025-09,Junior Secondary,Revenue,Examination Fees,4003,566000.00
+2025-09,Junior Secondary,Revenue,Transport Fees,4004,1121000.00
+2025-09,Junior Secondary,Revenue,Other Income,4006,212000.00
+2025-09,Junior Secondary,Expense,Staff Salaries,5001,7670000.00
+2025-09,Junior Secondary,Expense,Utilities,5002,661000.00
+2025-09,Junior Secondary,Expense,Learning Materials,5003,826000.00
+2025-09,Junior Secondary,Expense,Transport Operations,5004,472000.00
+2025-09,Junior Secondary,Expense,Repairs & Maintenance,5005,307000.00
+2025-09,Junior Secondary,Expense,ICT Costs,5006,260000.00
+2025-09,Junior Secondary,Expense,Administrative Expenses,5007,413000.00
+2025-09,Junior Secondary,Expense,Marketing,5008,177000.00
+2025-09,Senior Secondary,Revenue,Tuition Fees,4001,15104000.00
+2025-09,Senior Secondary,Revenue,Registration Fees,4002,767000.00
+2025-09,Senior Secondary,Revenue,Examination Fees,4003,614000.00
+2025-09,Senior Secondary,Revenue,Transport Fees,4004,944000.00
+2025-09,Senior Secondary,Revenue,Other Income,4006,260000.00
+2025-09,Senior Secondary,Expense,Staff Salaries,5001,7198000.00
+2025-09,Senior Secondary,Expense,Utilities,5002,637000.00
+2025-09,Senior Secondary,Expense,Learning Materials,5003,885000.00
+2025-09,Senior Secondary,Expense,Transport Operations,5004,413000.00
+2025-09,Senior Secondary,Expense,Repairs & Maintenance,5005,330000.00
+2025-09,Senior Secondary,Expense,ICT Costs,5006,330000.00
+2025-09,Senior Secondary,Expense,Administrative Expenses,5007,389000.00
+2025-09,Senior Secondary,Expense,Marketing,5008,189000.00
+2025-09,Administration,Expense,Staff Salaries,5001,3658000.00
+2025-09,Administration,Expense,Utilities,5002,496000.00
+2025-09,Administration,Expense,Learning Materials,5003,106000.00
+2025-09,Administration,Expense,Transport Operations,5004,118000.00
+2025-09,Administration,Expense,Repairs & Maintenance,5005,413000.00
+2025-09,Administration,Expense,ICT Costs,5006,354000.00
+2025-09,Administration,Expense,Administrative Expenses,5007,1003000.00
+2025-09,Administration,Expense,Marketing,5008,354000.00
+2025-09,ICT & E-Learning,Revenue,Other Income,4006,413000.00
+2025-09,ICT & E-Learning,Expense,Staff Salaries,5001,1121000.00
+2025-09,ICT & E-Learning,Expense,Utilities,5002,212000.00
+2025-09,ICT & E-Learning,Expense,Learning Materials,5003,142000.00
+2025-09,ICT & E-Learning,Expense,Repairs & Maintenance,5005,142000.00
+2025-09,ICT & E-Learning,Expense,ICT Costs,5006,826000.00
+2025-09,ICT & E-Learning,Expense,Administrative Expenses,5007,106000.00
+2025-09,ICT & E-Learning,Expense,Marketing,5008,142000.00
+2025-10,Primary School,Revenue,Tuition Fees,4001,18500000.00
+2025-10,Primary School,Revenue,Registration Fees,4002,900000.00
+2025-10,Primary School,Revenue,Examination Fees,4003,550000.00
+2025-10,Primary School,Revenue,Transport Fees,4004,1300000.00
+2025-10,Primary School,Revenue,Other Income,4006,250000.00
+2025-10,Primary School,Expense,Staff Salaries,5001,7800000.00
+2025-10,Primary School,Expense,Utilities,5002,650000.00
+2025-10,Primary School,Expense,Learning Materials,5003,850000.00
+2025-10,Primary School,Expense,Transport Operations,5004,500000.00
+2025-10,Primary School,Expense,Repairs & Maintenance,5005,300000.00
+2025-10,Primary School,Expense,ICT Costs,5006,250000.00
+2025-10,Primary School,Expense,Administrative Expenses,5007,400000.00
+2025-10,Primary School,Expense,Marketing,5008,180000.00
+2025-10,Junior Secondary,Revenue,Tuition Fees,4001,14200000.00
+2025-10,Junior Secondary,Revenue,Registration Fees,4002,700000.00
+2025-10,Junior Secondary,Revenue,Examination Fees,4003,480000.00
+2025-10,Junior Secondary,Revenue,Transport Fees,4004,950000.00
+2025-10,Junior Secondary,Revenue,Other Income,4006,180000.00
+2025-10,Junior Secondary,Expense,Staff Salaries,5001,6500000.00
+2025-10,Junior Secondary,Expense,Utilities,5002,560000.00
+2025-10,Junior Secondary,Expense,Learning Materials,5003,700000.00
+2025-10,Junior Secondary,Expense,Transport Operations,5004,400000.00
+2025-10,Junior Secondary,Expense,Repairs & Maintenance,5005,260000.00
+2025-10,Junior Secondary,Expense,ICT Costs,5006,220000.00
+2025-10,Junior Secondary,Expense,Administrative Expenses,5007,350000.00
+2025-10,Junior Secondary,Expense,Marketing,5008,150000.00
+2025-10,Senior Secondary,Revenue,Tuition Fees,4001,12800000.00
+2025-10,Senior Secondary,Revenue,Registration Fees,4002,650000.00
+2025-10,Senior Secondary,Revenue,Examination Fees,4003,520000.00
+2025-10,Senior Secondary,Revenue,Transport Fees,4004,800000.00
+2025-10,Senior Secondary,Revenue,Other Income,4006,220000.00
+2025-10,Senior Secondary,Expense,Staff Salaries,5001,6100000.00
+2025-10,Senior Secondary,Expense,Utilities,5002,540000.00
+2025-10,Senior Secondary,Expense,Learning Materials,5003,750000.00
+2025-10,Senior Secondary,Expense,Transport Operations,5004,350000.00
+2025-10,Senior Secondary,Expense,Repairs & Maintenance,5005,280000.00
+2025-10,Senior Secondary,Expense,ICT Costs,5006,280000.00
+2025-10,Senior Secondary,Expense,Administrative Expenses,5007,330000.00
+2025-10,Senior Secondary,Expense,Marketing,5008,160000.00
+2025-10,Administration,Expense,Staff Salaries,5001,3100000.00
+2025-10,Administration,Expense,Utilities,5002,420000.00
+2025-10,Administration,Expense,Learning Materials,5003,90000.00
+2025-10,Administration,Expense,Transport Operations,5004,100000.00
+2025-10,Administration,Expense,Repairs & Maintenance,5005,350000.00
+2025-10,Administration,Expense,ICT Costs,5006,300000.00
+2025-10,Administration,Expense,Administrative Expenses,5007,850000.00
+2025-10,Administration,Expense,Marketing,5008,300000.00
+2025-10,ICT & E-Learning,Revenue,Other Income,4006,350000.00
+2025-10,ICT & E-Learning,Expense,Staff Salaries,5001,950000.00
+2025-10,ICT & E-Learning,Expense,Utilities,5002,180000.00
+2025-10,ICT & E-Learning,Expense,Learning Materials,5003,120000.00
+2025-10,ICT & E-Learning,Expense,Repairs & Maintenance,5005,120000.00
+2025-10,ICT & E-Learning,Expense,ICT Costs,5006,700000.00
+2025-10,ICT & E-Learning,Expense,Administrative Expenses,5007,90000.00
+2025-10,ICT & E-Learning,Expense,Marketing,5008,120000.00
+2025-11,Primary School,Revenue,Tuition Fees,4001,18500000.00
+2025-11,Primary School,Revenue,Registration Fees,4002,900000.00
+2025-11,Primary School,Revenue,Examination Fees,4003,550000.00
+2025-11,Primary School,Revenue,Transport Fees,4004,1300000.00
+2025-11,Primary School,Revenue,Other Income,4006,250000.00
+2025-11,Primary School,Expense,Staff Salaries,5001,7800000.00
+2025-11,Primary School,Expense,Utilities,5002,650000.00
+2025-11,Primary School,Expense,Learning Materials,5003,850000.00
+2025-11,Primary School,Expense,Transport Operations,5004,500000.00
+2025-11,Primary School,Expense,Repairs & Maintenance,5005,300000.00
+2025-11,Primary School,Expense,ICT Costs,5006,250000.00
+2025-11,Primary School,Expense,Administrative Expenses,5007,400000.00
+2025-11,Primary School,Expense,Marketing,5008,180000.00
+2025-11,Junior Secondary,Revenue,Tuition Fees,4001,14200000.00
+2025-11,Junior Secondary,Revenue,Registration Fees,4002,700000.00
+2025-11,Junior Secondary,Revenue,Examination Fees,4003,480000.00
+2025-11,Junior Secondary,Revenue,Transport Fees,4004,950000.00
+2025-11,Junior Secondary,Revenue,Other Income,4006,180000.00
+2025-11,Junior Secondary,Expense,Staff Salaries,5001,6500000.00
+2025-11,Junior Secondary,Expense,Utilities,5002,560000.00
+2025-11,Junior Secondary,Expense,Learning Materials,5003,700000.00
+2025-11,Junior Secondary,Expense,Transport Operations,5004,400000.00
+2025-11,Junior Secondary,Expense,Repairs & Maintenance,5005,260000.00
+2025-11,Junior Secondary,Expense,ICT Costs,5006,220000.00
+2025-11,Junior Secondary,Expense,Administrative Expenses,5007,350000.00
+2025-11,Junior Secondary,Expense,Marketing,5008,150000.00
+2025-11,Senior Secondary,Revenue,Tuition Fees,4001,12800000.00
+2025-11,Senior Secondary,Revenue,Registration Fees,4002,650000.00
+2025-11,Senior Secondary,Revenue,Examination Fees,4003,520000.00
+2025-11,Senior Secondary,Revenue,Transport Fees,4004,800000.00
+2025-11,Senior Secondary,Revenue,Other Income,4006,220000.00
+2025-11,Senior Secondary,Expense,Staff Salaries,5001,6100000.00
+2025-11,Senior Secondary,Expense,Utilities,5002,540000.00
+2025-11,Senior Secondary,Expense,Learning Materials,5003,750000.00
+2025-11,Senior Secondary,Expense,Transport Operations,5004,350000.00
+2025-11,Senior Secondary,Expense,Repairs & Maintenance,5005,280000.00
+2025-11,Senior Secondary,Expense,ICT Costs,5006,280000.00
+2025-11,Senior Secondary,Expense,Administrative Expenses,5007,330000.00
+2025-11,Senior Secondary,Expense,Marketing,5008,160000.00
+2025-11,Administration,Expense,Staff Salaries,5001,3100000.00
+2025-11,Administration,Expense,Utilities,5002,420000.00
+2025-11,Administration,Expense,Learning Materials,5003,90000.00
+2025-11,Administration,Expense,Transport Operations,5004,100000.00
+2025-11,Administration,Expense,Repairs & Maintenance,5005,350000.00
+2025-11,Administration,Expense,ICT Costs,5006,300000.00
+2025-11,Administration,Expense,Administrative Expenses,5007,850000.00
+2025-11,Administration,Expense,Marketing,5008,300000.00
+2025-11,ICT & E-Learning,Revenue,Other Income,4006,350000.00
+2025-11,ICT & E-Learning,Expense,Staff Salaries,5001,950000.00
+2025-11,ICT & E-Learning,Expense,Utilities,5002,180000.00
+2025-11,ICT & E-Learning,Expense,Learning Materials,5003,120000.00
+2025-11,ICT & E-Learning,Expense,Repairs & Maintenance,5005,120000.00
+2025-11,ICT & E-Learning,Expense,ICT Costs,5006,700000.00
+2025-11,ICT & E-Learning,Expense,Administrative Expenses,5007,90000.00
+2025-11,ICT & E-Learning,Expense,Marketing,5008,120000.00
+2025-12,Primary School,Revenue,Tuition Fees,4001,14430000.00
+2025-12,Primary School,Revenue,Registration Fees,4002,702000.00
+2025-12,Primary School,Revenue,Examination Fees,4003,429000.00
+2025-12,Primary School,Revenue,Transport Fees,4004,1014000.00
+2025-12,Primary School,Revenue,Other Income,4006,195000.00
+2025-12,Primary School,Expense,Staff Salaries,5001,6084000.00
+2025-12,Primary School,Expense,Utilities,5002,507000.00
+2025-12,Primary School,Expense,Learning Materials,5003,663000.00
+2025-12,Primary School,Expense,Transport Operations,5004,390000.00
+2025-12,Primary School,Expense,Repairs & Maintenance,5005,234000.00
+2025-12,Primary School,Expense,ICT Costs,5006,195000.00
+2025-12,Primary School,Expense,Administrative Expenses,5007,312000.00
+2025-12,Primary School,Expense,Marketing,5008,140000.00
+2025-12,Junior Secondary,Revenue,Tuition Fees,4001,11076000.00
+2025-12,Junior Secondary,Revenue,Registration Fees,4002,546000.00
+2025-12,Junior Secondary,Revenue,Examination Fees,4003,374000.00
+2025-12,Junior Secondary,Revenue,Transport Fees,4004,741000.00
+2025-12,Junior Secondary,Revenue,Other Income,4006,140000.00
+2025-12,Junior Secondary,Expense,Staff Salaries,5001,5070000.00
+2025-12,Junior Secondary,Expense,Utilities,5002,437000.00
+2025-12,Junior Secondary,Expense,Learning Materials,5003,546000.00
+2025-12,Junior Secondary,Expense,Transport Operations,5004,312000.00
+2025-12,Junior Secondary,Expense,Repairs & Maintenance,5005,203000.00
+2025-12,Junior Secondary,Expense,ICT Costs,5006,172000.00
+2025-12,Junior Secondary,Expense,Administrative Expenses,5007,273000.00
+2025-12,Junior Secondary,Expense,Marketing,5008,117000.00
+2025-12,Senior Secondary,Revenue,Tuition Fees,4001,9984000.00
+2025-12,Senior Secondary,Revenue,Registration Fees,4002,507000.00
+2025-12,Senior Secondary,Revenue,Examination Fees,4003,406000.00
+2025-12,Senior Secondary,Revenue,Transport Fees,4004,624000.00
+2025-12,Senior Secondary,Revenue,Other Income,4006,172000.00
+2025-12,Senior Secondary,Expense,Staff Salaries,5001,4758000.00
+2025-12,Senior Secondary,Expense,Utilities,5002,421000.00
+2025-12,Senior Secondary,Expense,Learning Materials,5003,585000.00
+2025-12,Senior Secondary,Expense,Transport Operations,5004,273000.00
+2025-12,Senior Secondary,Expense,Repairs & Maintenance,5005,218000.00
+2025-12,Senior Secondary,Expense,ICT Costs,5006,218000.00
+2025-12,Senior Secondary,Expense,Administrative Expenses,5007,257000.00
+2025-12,Senior Secondary,Expense,Marketing,5008,125000.00
+2025-12,Administration,Expense,Staff Salaries,5001,2418000.00
+2025-12,Administration,Expense,Utilities,5002,328000.00
+2025-12,Administration,Expense,Learning Materials,5003,70000.00
+2025-12,Administration,Expense,Transport Operations,5004,78000.00
+2025-12,Administration,Expense,Repairs & Maintenance,5005,273000.00
+2025-12,Administration,Expense,ICT Costs,5006,234000.00
+2025-12,Administration,Expense,Administrative Expenses,5007,663000.00
+2025-12,Administration,Expense,Marketing,5008,234000.00
+2025-12,ICT & E-Learning,Revenue,Other Income,4006,273000.00
+2025-12,ICT & E-Learning,Expense,Staff Salaries,5001,741000.00
+2025-12,ICT & E-Learning,Expense,Utilities,5002,140000.00
+2025-12,ICT & E-Learning,Expense,Learning Materials,5003,94000.00
+2025-12,ICT & E-Learning,Expense,Repairs & Maintenance,5005,94000.00
+2025-12,ICT & E-Learning,Expense,ICT Costs,5006,546000.00
+2025-12,ICT & E-Learning,Expense,Administrative Expenses,5007,70000.00
+2025-12,ICT & E-Learning,Expense,Marketing,5008,94000.00
