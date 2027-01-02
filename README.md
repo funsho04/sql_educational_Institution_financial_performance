@@ -28,7 +28,7 @@
 - Revenue beat budget (**100.96%** attainment), but expenses exceeded the approved budget by **₦2.372 million**, with expenditure above budget in **eight months** and below in four — monthly cost monitoring needs tightening.
 - **Staff Salaries** overspent by **₦2.19 million**, almost the entire annual overspend, making payroll the first place to look for cost control.
 - **Primary School** was the largest revenue contributor (₦258.658m, 41.05% of revenue) with the highest departmental surplus (₦130.065m, 50.28% margin). Junior and Senior Secondary also recorded positive surpluses; Administration and ICT & E-Learning costs should be read in the context of shared institutional overheads.
-- Fee collection was **87.46%**, leaving **₦84.530 million** outstanding — the clearest opportunity for stronger collection follow-up. Junior Secondary collected best (**89.36%**), ahead of Primary School (86.63%) and Senior Secondary (86.47%).
+- Fee collection was **87.46%**, leaving **₦84.530 million** outstanding. The clearest opportunity for stronger collection follow-up. Junior Secondary collected best (**89.36%**), ahead of Primary School (86.63%) and Senior Secondary (86.47%).
 - Fee collection is reported separately from transaction revenue and is never added to it, to avoid double counting.
 
 ## How to run
