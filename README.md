@@ -2,7 +2,7 @@
 
 ![Ambike International School Financial Performance 2025 dashboard](images/ambike-international-school-dashboard.svg)
 
-**Ambike International School** was established in **2015** and has **1,000 students** in this dataset — **Primary School (420)**, **Junior Secondary (310)** and **Senior Secondary (270)**. This project uses **Microsoft SQL Server (SSMS 22)** and **T-SQL** to analyse the school's FY 2025 transactions, budgets and fee collection, and to turn the results into management reporting and decision-ready insights.
+**Ambike International School** was established in **2015** and has **1,000 students** in this dataset **Primary School (420)**, **Junior Secondary (310)** and **Senior Secondary (270)**. This project uses **Microsoft SQL Server (SSMS 22)** and **T-SQL** to analyse the school's FY 2025 transactions, budgets and fee collection, and to turn the results into management reporting and decision-ready insights.
 
 > **Data notice:** The dataset is synthetic and created for educational and portfolio demonstration purposes. It does not represent an actual institution or real financial records. Operating surplus is a management measure from the transaction data, not audited net profit.
 
